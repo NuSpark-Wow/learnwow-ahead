@@ -59,7 +59,14 @@ Reply with ONLY this JSON, nothing before or after it:
 {"items":[{"band":"This Month","when":"","title":"","sure":"Confirmed","summary":"","why":"","terms":[{"term":"","meaning":""}],"source":"","url":""}]}`;
 }
 
-async function callClaude(messages) {
+function extractJSON(text) {
+  const start = text.indexOf('{');
+  const end = text.lastIndexOf('}');
+  if (start < 0 || end < 0) throw new Error('No JSON in reply');
+  return JSON.parse(text.slice(start, end + 1));
+}
+
+async function callClaude(messages, useSearch = true) {
   const res = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: {
@@ -69,8 +76,8 @@ async function callClaude(messages) {
     },
     body: JSON.stringify({
       model: MODEL,
-      max_tokens: 16000,
-      tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 12 }],
+      max_tokens: 24000,
+      ...(useSearch ? { tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 10 }] } : {}),
       messages
     })
   });
@@ -87,10 +94,15 @@ async function research(cat, used) {
     data = await callClaude(messages);
   }
   const text = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n');
-  const start = text.indexOf('{');
-  const end = text.lastIndexOf('}');
-  if (start < 0 || end < 0) throw new Error('No JSON in reply');
-  const parsed = JSON.parse(text.slice(start, end + 1));
+  if (data.stop_reason === 'max_tokens') console.log('  reply hit the length limit');
+  let parsed;
+  try {
+    parsed = extractJSON(text);
+  } catch (e) {
+    console.log('  JSON broken, asking for a clean copy...');
+    const fix = await callClaude([{ role: 'user', content: 'Turn this into valid JSON in the shape {"items":[...]}, keeping only complete items. Reply with ONLY the JSON.\n\n' + text.slice(0, 60000) }], false);
+    parsed = extractJSON((fix.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n'));
+  }
   const items = (parsed.items || [])
     .filter(it => it && it.title && it.summary && BANDS.includes(it.band) && /^https?:\/\//.test(it.url || ''))
     .map(it => ({
@@ -117,10 +129,21 @@ async function main() {
   let anyNew = false;
 
   const used = [];
+  let didOne = false;
   const wait = ms => new Promise(r => setTimeout(r, ms));
   for (let c = 0; c < CATS.length; c++) {
     const cat = CATS[c];
-    if (c > 0) await wait(60000); // pause between categories so we don't hit the per-minute limit
+    const prev = old.categories && old.categories[cat.id];
+    const prevTime = prev && Date.parse(prev.updatedAt || old.updated || '');
+    const fresh = prev && prev.items && prev.items.length >= 6 && prevTime && (Date.now() - prevTime) < 3 * 24 * 3600 * 1000;
+    if (fresh && process.env.FORCE_ALL !== '1') {
+      out.categories[cat.id] = prev;
+      (prev.items || []).forEach(it => used.push(it.title));
+      console.log(`${cat.name}: already fresh, skipping`);
+      continue;
+    }
+    if (didOne) await wait(60000); // pause between categories so we don't hit the per-minute limit
+    didOne = true;
     let items = null;
     for (let attempt = 1; attempt <= 3 && !items; attempt++) {
       try {
@@ -133,7 +156,7 @@ async function main() {
       }
     }
     if (items) {
-      out.categories[cat.id] = { name: cat.name, checked: today(), items };
+      out.categories[cat.id] = { name: cat.name, checked: today(), updatedAt: new Date().toISOString(), items };
       items.forEach(it => used.push(it.title));
       anyNew = true;
     } else if (old.categories && old.categories[cat.id] && old.categories[cat.id].items && old.categories[cat.id].items.length) {
@@ -145,8 +168,8 @@ async function main() {
   }
 
   if (!anyNew) {
-    console.error('No category updated; leaving file unchanged.');
-    process.exit(1);
+    console.log('Nothing new this run; leaving file unchanged.');
+    return;
   }
   fs.writeFileSync(FILE, JSON.stringify(out, null, 2));
   console.log('Wrote ahead.json');
