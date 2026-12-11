@@ -28,26 +28,24 @@ function today() {
   return new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'America/New_York' });
 }
 
-function buildPrompt(cat, used) {
+function buildPrompt(cat, used, bands) {
+  const n = bands.length * 2;
+  const list = bands.map((b, i) => `${i + 1}. "${b}"`).join('\n');
   return `Today is ${today()}. You are the researcher for "What's Next: Learn...Wow! News Ahead," a family-friendly learning website for curious adults in the United States.
 
 Category: ${cat.name} — ${cat.focus}.
 
-Use web search to find 12 real, upcoming things in this category, ordered from closest to farthest away. Exactly 2 items for each of these 6 time bands, counted from today:
-1. "This Month"
-2. "Next 3 Months"
-3. "Next 6 Months"
-4. "Next Year"
-5. "2 to 3 Years"
-6. "3 to 5 Years"
+Use web search to find ${n} real, upcoming things in this category, ordered from closest to farthest away. Exactly 2 items for each of these time bands, counted from today:
+${list}
 
 Rules:
 - Every item must be backed by a real source you found in this search (an announced date, an official plan, a scheduled launch, a rule taking effect, a trial due to report, a published roadmap or expert report). Do not guess or invent anything.
-- Bands 1-4: use "Confirmed" if a date or event is officially set, "Likely" if it is planned or widely expected but not locked in.
-- Bands 5-6: use "Expert Forecast", based on published roadmaps, agency plans or expert reports.
+- "This Month" through "Next Year": use "Confirmed" if a date or event is officially set, "Likely" if it is planned or widely expected but not locked in.
+- "2 to 3 Years" and "3 to 5 Years": use "Expert Forecast", based on published roadmaps, company plans or expert reports.
+- Keep each item short: summary under 120 words, why under 60 words.
 - Sources: prefer official sources (agencies, companies, journals, universities, event organizers) or major news outlets. Never use Wikipedia, stock-trading, investing-tip or biotech-catalyst calendar sites.
 - Do not repeat these items already covered in other categories: ${used.length ? used.join('; ') : 'none yet'}.
-- National or global topics, not local. No politics, elections, crime, war, or anything sexual, reproductive or graphic.
+- National or global topics, not local. No elections, party politics, crime, war, or anything sexual, reproductive or graphic. (New laws or official rules that take effect, like safety or privacy rules, are fine to include as plain facts.)
 - Write in plain English for a general adult reader. In "summary" and "why", wrap 2-3 key words in **double asterisks** to bold them.
 - "summary": 2 short paragraphs (separate them with a blank line) explaining what is expected and the background.
 - "why": 1 paragraph on what it could change for everyday people.
@@ -76,17 +74,47 @@ async function callClaude(messages, useSearch = true) {
     },
     body: JSON.stringify({
       model: MODEL,
-      max_tokens: 24000,
-      ...(useSearch ? { tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 10 }] } : {}),
+      max_tokens: 16000,
+      ...(useSearch ? { tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 6 }] } : {}),
       messages
     })
   });
+  if (res.status === 429 || res.status === 529) {
+    const secs = Number(res.headers.get('retry-after')) || 90;
+    console.log(`  API busy (${res.status}), waiting ${secs}s...`);
+    await new Promise(r => setTimeout(r, secs * 1000));
+    return callClaude(messages, useSearch);
+  }
   if (!res.ok) throw new Error(`API ${res.status}: ${(await res.text()).slice(0, 300)}`);
   return res.json();
 }
 
+// Each category is researched in two smaller halves (near future, far future).
+// Smaller replies are less likely to break, run long, or hit rate limits.
+const HALVES = [BANDS.slice(0, 3), BANDS.slice(3)];
+
 async function research(cat, used) {
-  const messages = [{ role: 'user', content: buildPrompt(cat, used) }];
+  const all = [];
+  for (let h = 0; h < HALVES.length; h++) {
+    if (h > 0) await new Promise(r => setTimeout(r, 45000));
+    let got = null;
+    for (let attempt = 1; attempt <= 2 && !got; attempt++) {
+      try {
+        got = await researchPart(cat, used.concat(all.map(it => it.title)), HALVES[h]);
+        console.log(`  ${HALVES[h][0]} to ${HALVES[h][HALVES[h].length - 1]}: ${got.length} items`);
+      } catch (err) {
+        console.error(`  part ${h + 1} try ${attempt} failed: ${err.message}`);
+        if (attempt < 2) await new Promise(r => setTimeout(r, 60000));
+      }
+    }
+    if (got) all.push(...got);
+  }
+  if (all.length < 6) throw new Error(`Only ${all.length} usable items`);
+  return all.sort((a, b) => BANDS.indexOf(a.band) - BANDS.indexOf(b.band));
+}
+
+async function researchPart(cat, used, bands) {
+  const messages = [{ role: 'user', content: buildPrompt(cat, used, bands) }];
   let data = await callClaude(messages);
   // Long searches can pause; continue up to 3 times.
   for (let i = 0; i < 3 && data.stop_reason === 'pause_turn'; i++) {
@@ -104,7 +132,7 @@ async function research(cat, used) {
     parsed = extractJSON((fix.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n'));
   }
   const items = (parsed.items || [])
-    .filter(it => it && it.title && it.summary && BANDS.includes(it.band) && /^https?:\/\//.test(it.url || ''))
+    .filter(it => it && it.title && it.summary && bands.includes(it.band) && /^https?:\/\//.test(it.url || ''))
     .map(it => ({
       band: it.band,
       when: String(it.when || '').slice(0, 40),
@@ -117,7 +145,7 @@ async function research(cat, used) {
       url: it.url
     }))
     .sort((a, b) => BANDS.indexOf(a.band) - BANDS.indexOf(b.band));
-  if (items.length < 6) throw new Error(`Only ${items.length} usable items`);
+  if (items.length < 2) throw new Error(`Only ${items.length} usable items`);
   return items;
 }
 
@@ -142,17 +170,17 @@ async function main() {
       console.log(`${cat.name}: already fresh, skipping`);
       continue;
     }
-    if (didOne) await wait(60000); // pause between categories so we don't hit the per-minute limit
+    if (didOne) await wait(45000); // pause between categories so we don't hit the per-minute limit
     didOne = true;
     let items = null;
-    for (let attempt = 1; attempt <= 3 && !items; attempt++) {
+    for (let attempt = 1; attempt <= 2 && !items; attempt++) {
       try {
         console.log(`Researching ${cat.name} (try ${attempt})...`);
         items = await research(cat, used);
         console.log(`  ${items.length} items`);
       } catch (err) {
         console.error(`  ${cat.name} try ${attempt} failed: ${err.message}`);
-        if (attempt < 3) await wait(90000);
+        if (attempt < 2) await wait(90000);
       }
     }
     if (items) {
