@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T02:01:33.727Z",
-  "checked": "December 10, 2026",
+  "updated": "2026-12-11T16:52:03.820Z",
+  "checked": "December 11, 2026",
   "bands": [
     "This Month",
     "Next 3 Months",
@@ -750,8 +750,246 @@
     },
     "ai": {
       "name": "AI",
-      "checked": "",
-      "items": []
+      "checked": "December 11, 2026",
+      "updatedAt": "2026-12-11T16:54:29.329Z",
+      "items": [
+        {
+          "band": "This Month",
+          "when": "December 12–13, 2026",
+          "title": "NeurIPS, a top AI research conference, wraps up in three cities",
+          "sure": "Confirmed",
+          "summary": "NeurIPS is one of the world's biggest **AI research** conferences. This year it runs in three cities at once: Sydney (Dec 6–12), plus Atlanta and Paris (Dec 9–13).\n\nThe last days are given over to specialist **workshops** and competitions. Paris and Atlanta hold theirs on December 12–13. Researchers use these sessions to share early results before they reach everyday products.",
+          "why": "The ideas shared here often turn up later in chatbots, translation, photo tools and medical software. It is a preview of where **everyday AI** may head next.",
+          "terms": [
+            {
+              "term": "Workshop",
+              "meaning": "A smaller meeting where experts focus on one topic, swap early findings and test new ideas."
+            },
+            {
+              "term": "Machine learning",
+              "meaning": "A way of building software that learns patterns from examples instead of following fixed step-by-step rules."
+            }
+          ],
+          "source": "NeurIPS",
+          "url": "https://neurips.cc/virtual/2026/loc/paris/index.html"
+        },
+        {
+          "band": "This Month",
+          "when": "Mid to late December 2026",
+          "title": "Colorado finalizes the rules behind its rewritten AI law",
+          "sure": "Likely",
+          "summary": "Colorado replaced its first AI law with a narrower one that centers on **disclosure**. The state attorney general must issue the rules for it by January 1, 2027. Rules were adopted on November 19, but they become final only after a date is published, and none had been set by early December.\n\nA court case brought by xAI also affects timing. The attorney general has agreed not to start enforcing the law until two weeks after a judge rules on a request to pause it.",
+          "why": "If you apply for a job, loan, insurance or healthcare in Colorado, these rules decide what **notice** you get when software helps make the decision. They also decide whether you can ask for a **human review**.",
+          "terms": [
+            {
+              "term": "Rulemaking",
+              "meaning": "The official process where an agency writes the detailed rules that explain how a law will work."
+            },
+            {
+              "term": "Preliminary injunction",
+              "meaning": "A temporary court order that pauses a law or action while a lawsuit continues."
+            }
+          ],
+          "source": "N. Seshadri (Substack)",
+          "url": "https://nseshadri.substack.com/p/colorados-ai-law-starts-january-1"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "January 1, 2027",
+          "title": "A wave of new US state AI laws starts on New Year's Day",
+          "sure": "Confirmed",
+          "summary": "One analysis counts 48 new state AI laws and 7 new compliance milestones that start on **January 1, 2027**. They include Colorado's rewritten law, New York's RAISE Act for frontier AI developers, and California rules on automated decisions.\n\nOther rules cover **chatbots** and minors, such as crisis-response plans and limits on AI companions. A few start later, on February 1 or July 1. Start dates are not the same as enforcement dates, and Colorado's enforcement is on hold pending a court ruling.",
+          "why": "Chatbots, hiring tools and insurance systems you use may start showing new notices. They may also offer ways to opt out or ask for a person to review a decision. Protections will differ depending on the **state** where you live.",
+          "terms": [
+            {
+              "term": "Frontier AI developer",
+              "meaning": "A company building the most powerful, cutting-edge AI models."
+            },
+            {
+              "term": "Automated decision tool",
+              "meaning": "Software that scores or screens people, for example for jobs, loans or insurance."
+            }
+          ],
+          "source": "Luiza's Newsletter",
+          "url": "https://www.luizasnewsletter.com/p/a-legal-tsunami-is-coming-for-ai"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "January 1, 2027",
+          "title": "California bans toys with built-in AI companion chatbots",
+          "sure": "Confirmed",
+          "summary": "From **January 1, 2027**, California bans making, marketing or selling toys that contain a companion chatbot. The ban lasts until January 1, 2031.\n\nIt is part of a wider set of 2027 state rules on **AI companions**. Connecticut, for example, will require companion operators to post protocols for self-harm and violence risks. It will also bar them from presenting themselves as human.",
+          "why": "Parents shopping for talking toys will see fewer chatbot-powered products on California shelves. It signals how states may treat **children's AI** products, and other states could follow.",
+          "terms": [
+            {
+              "term": "Companion chatbot",
+              "meaning": "An AI program designed to chat like a friend and keep up an ongoing relationship with the user."
+            }
+          ],
+          "source": "AIbase",
+          "url": "https://news.aibase.com/news/872590478332218707"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "March 15–18, 2027",
+          "title": "NVIDIA's GTC AI conference returns to San Jose",
+          "sure": "Confirmed",
+          "summary": "NVIDIA's **GTC** conference runs March 15–18, 2027 in San Jose, California. Chief executive Jensen Huang usually gives the keynote, and the company often reveals new AI chips and software there.\n\nThe 2027 program covers **agentic AI**, AI for science, robotics and AI safety and security. Organizers expect tens of thousands of attendees, and many sessions stream online.",
+          "why": "NVIDIA chips power much of today's AI. What the company announces can affect how fast and how cheaply **chatbots**, robots and online services improve, and so what reaches phones and homes.",
+          "terms": [
+            {
+              "term": "Agentic AI",
+              "meaning": "AI that can carry out multi-step tasks on its own, such as booking or researching, instead of only answering questions."
+            },
+            {
+              "term": "Accelerated computing",
+              "meaning": "Using special chips, such as graphics processors, to run heavy workloads far faster than ordinary processors."
+            }
+          ],
+          "source": "Animation World Network (event listing)",
+          "url": "https://www.awn.com/event/nvidia-gtc-2027"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "Mid to late May 2027",
+          "title": "Google I/O is expected to show off the next Gemini AI features",
+          "sure": "Likely",
+          "summary": "Google holds its yearly developer conference, **Google I/O**, in mid-to-late May. The 2026 edition was May 19–20 at Shoreline Amphitheatre in Mountain View. As of the sources found, Google had not officially announced 2027 dates, and listings disagree.\n\nI/O is where Google usually presents updates to **Gemini**, Android, Chrome and Search. It also tends to preview AI features coming to its products.",
+          "why": "Many people use Google's search, phones and Gmail every day. I/O is where changes to these tools are previewed, such as smarter **AI assistants** and new ways to search. The dates are still unconfirmed.",
+          "terms": [
+            {
+              "term": "Gemini",
+              "meaning": "Google's family of AI models and its AI assistant."
+            },
+            {
+              "term": "Developer conference",
+              "meaning": "An event where a company shows programmers new tools and features for its products."
+            }
+          ],
+          "source": "Wokeey",
+          "url": "https://www.wokeey.com/events/google-io-guide/"
+        },
+        {
+          "band": "Next Year",
+          "when": "December 2027",
+          "title": "Europe's main AI Act rules for hiring, credit and school AI tools begin",
+          "sure": "Confirmed",
+          "summary": "The EU's AI Act rules for '**high-risk**' AI now apply from 2 December 2027. This covers AI used in hiring, credit scoring, education, law enforcement and border control. Companies must keep risk records, use quality data and allow human oversight.\n\nThe date was originally 2 August 2026. A 2026 law called the Digital Omnibus pushed it back 16 months and entered into force in July 2026. AI built into regulated products, such as medical devices, gets until 2 August 2028.",
+          "why": "Many US companies sell AI tools in Europe, so they may adopt these **safety checks** more widely. People in Europe should get more **transparency** when software helps decide on a job, a loan or a school place.",
+          "terms": [
+            {
+              "term": "High-risk AI",
+              "meaning": "AI used for decisions that can seriously affect people's lives, such as jobs, loans or education."
+            },
+            {
+              "term": "Digital Omnibus",
+              "meaning": "A 2026 EU law package that simplified rules and delayed some AI Act deadlines."
+            }
+          ],
+          "source": "Technology.org",
+          "url": "https://www.technology.org/2026/10/13/eu-ai-act-deadlines-after-the-digital-omnibus-what-applies-from-december-2026-to-august-2028/"
+        },
+        {
+          "band": "Next Year",
+          "when": "Second half of 2027",
+          "title": "NVIDIA plans 'Rubin Ultra,' its next big step in AI chips",
+          "sure": "Likely",
+          "summary": "NVIDIA says its '**Rubin Ultra**' data-center AI platform is planned for the second half of 2027. It follows the standard Rubin generation, which the company says is already in production for late 2026. It is aimed at giant AI data centers, not home computers.\n\nNVIDIA calls its roadmap intact. Reports of delays to the large rack-sized systems that Rubin Ultra needs mean the timing is not locked in.",
+          "why": "These chips power the **AI services** people use every day, such as chatbots and image tools. Faster hardware can make those tools quicker and cheaper to run. It also raises **power demand** at data centers.",
+          "terms": [
+            {
+              "term": "GPU",
+              "meaning": "A computer chip that does many calculations at once, which makes it well suited to training and running AI."
+            },
+            {
+              "term": "Rack",
+              "meaning": "A tall cabinet in a data center holding many computers wired together."
+            }
+          ],
+          "source": "CloudsPress",
+          "url": "https://www.cloudspress.com/nvidias-rubin-ultra-and-feynman-roadmap-what-the-2027-and-2028-ai-platforms-mean/"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "March 2028",
+          "title": "OpenAI aims for an 'automated AI researcher'",
+          "sure": "Expert Forecast",
+          "summary": "OpenAI says it is making strong progress toward an **automated AI researcher** by March 2028. This is a system meant to work on AI research under human supervision. The company says it has already reached an earlier goal, a 'research intern' that can handle tasks taking a skilled researcher a few days.\n\nOpenAI says automated research could also help with AI safety. It also says overall progress may not keep pace with its internal measures.",
+          "why": "If it works, AI could speed up research on new **AI models** and possibly on science more broadly. It also raises questions about **human oversight** of AI that helps build AI.",
+          "terms": [
+            {
+              "term": "Automated AI researcher",
+              "meaning": "An AI system that can plan and carry out research projects with little hand-holding."
+            },
+            {
+              "term": "Alignment",
+              "meaning": "Work to make sure AI systems act in line with human goals and values."
+            }
+          ],
+          "source": "OpenAI",
+          "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "2028",
+          "title": "NVIDIA's 'Feynman' AI chip generation is slated for 2028",
+          "sure": "Expert Forecast",
+          "summary": "NVIDIA's public roadmap shows a next-generation AI chip platform called **Feynman** arriving in 2028, after Rubin and Rubin Ultra. It is described as using advanced 3D stacking, custom high-speed memory and a new companion processor.\n\nFull details and specifications have not been published. The 2028 date is a roadmap target, not a guaranteed ship date.",
+          "why": "Each new chip generation tends to make AI systems **faster and more efficient**. That can mean better AI tools and lower running costs. It also keeps pressure on **electricity use** at data centers.",
+          "terms": [
+            {
+              "term": "3D stacking",
+              "meaning": "Layering chip parts on top of each other so they sit closer together and work faster."
+            },
+            {
+              "term": "HBM",
+              "meaning": "High-bandwidth memory, very fast memory placed right next to AI chips."
+            }
+          ],
+          "source": "TweakTown",
+          "url": "https://www.tweaktown.com/news/110521/nvidia-updates-roadmap-with-new-details-on-its-next-gen-gpu-feynman-coming-in-2028/index.html"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "End of 2029",
+          "title": "OpenAI and Broadcom plan 10 gigawatts of custom AI chips",
+          "sure": "Expert Forecast",
+          "summary": "OpenAI and Broadcom announced a plan to deploy **10 gigawatts** of custom AI chips designed by OpenAI. Racks were to start going in during the second half of 2026. Full deployment is targeted by the end of 2029.\n\nThe chips are built to run OpenAI's models. The plan sits alongside OpenAI's separate deals with NVIDIA and AMD.",
+          "why": "This is part of a huge **computing build-out** behind chatbots and AI assistants. Own-design chips could help lower costs over time. The scale also shows how much **power and land** AI now needs.",
+          "terms": [
+            {
+              "term": "Gigawatt",
+              "meaning": "A unit of power equal to one billion watts, enough for roughly a large city's homes."
+            },
+            {
+              "term": "Accelerator",
+              "meaning": "A specialized chip built to speed up AI calculations."
+            }
+          ],
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/openai-broadcom-to-co-develop-10gw-of-custom-ai-chips"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "By 2030",
+          "title": "AI could help double data-center electricity use by 2030",
+          "sure": "Expert Forecast",
+          "summary": "The International Energy Agency (IEA) projects that electricity use by data centers worldwide will more than double by 2030, to around **945 terawatt-hours**. That is slightly more than Japan uses today. AI is the biggest driver, with demand from AI-focused data centers expected to more than quadruple.\n\nIn the US, data centers are on course to account for almost half of the growth in electricity demand through 2030.",
+          "why": "AI's growth could show up in **power grids**, planning for new plants and possibly electricity bills in some regions. The IEA also says AI may help the energy sector work more **efficiently**.",
+          "terms": [
+            {
+              "term": "Terawatt-hour (TWh)",
+              "meaning": "A very large unit of energy, equal to one billion kilowatt-hours."
+            },
+            {
+              "term": "AI-optimised data centre",
+              "meaning": "A computer facility built mainly to train and run AI, using very power-hungry chips."
+            }
+          ],
+          "source": "International Energy Agency (IEA)",
+          "url": "https://www.iea.org/news/ai-is-set-to-drive-surging-electricity-demand-from-data-centres-while-offering-the-potential-to-transform-how-the-energy-sector-works"
+        }
+      ]
     },
     "world": {
       "name": "Our World",
