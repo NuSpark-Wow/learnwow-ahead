@@ -43,7 +43,7 @@ Rules:
 - "This Month" through "Next Year": use "Confirmed" if a date or event is officially set, "Likely" if it is planned or widely expected but not locked in.
 - "2 to 3 Years" and "3 to 5 Years": use "Expert Forecast", based on published roadmaps, company plans or expert reports.
 - Keep each item short: summary under 120 words, why under 60 words.
-- Sources: prefer official sources (agencies, companies, journals, universities, event organizers) or major news outlets. Never use Wikipedia, stock-trading, investing-tip or biotech-catalyst calendar sites.
+- Sources: use ONLY official sources (government agencies, the company or organization itself, journals, universities, event organizers' own sites) or major national news outlets (for example AP, Reuters, BBC, NPR, The New York Times, The Wall Street Journal, CNBC, The Verge, Wired, Ars Technica, Science, Nature, STAT). Never use blogs, Substack or Medium posts, newsletters, small tech-news sites, event-listing or "guide" sites, press-release reposting sites, social media, Wikipedia, or stock-trading, investing-tip or catalyst-calendar sites. If you can't find a strong source for an item, pick a different item.
 - Do not repeat these items already covered in other categories: ${used.length ? used.join('; ') : 'none yet'}.
 - National or global topics, not local. No elections, party politics, crime, war, or anything sexual, reproductive or graphic. (New laws or official rules that take effect, like safety or privacy rules, are fine to include as plain facts.)
 - Write in plain English for a general adult reader. In "summary" and "why", wrap 2-3 key words in **double asterisks** to bold them.
@@ -63,6 +63,9 @@ function extractJSON(text) {
   if (start < 0 || end < 0) throw new Error('No JSON in reply');
   return JSON.parse(text.slice(start, end + 1));
 }
+
+// Sources that are never allowed, even if the AI picks them.
+const BLOCKED = /(substack\.com|medium\.com|newsletter|blogspot\.|wordpress\.com|tumblr\.|reddit\.com|quora\.com|linkedin\.com|facebook\.com|twitter\.com|\/\/(www\.)?x\.com|youtube\.com|tiktok\.com|wikipedia\.org|prnewswire|globenewswire|businesswire|einpresswire|openpr\.com|aibase\.com|wokeey\.com|cloudspress\.com|awn\.com\/event|seekingalpha|fool\.com|benzinga|investorplace|biopharmcatalyst)/i;
 
 async function callClaude(messages, useSearch = true) {
   const res = await fetch('https://api.anthropic.com/v1/messages', {
@@ -132,7 +135,7 @@ async function researchPart(cat, used, bands) {
     parsed = extractJSON((fix.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n'));
   }
   const items = (parsed.items || [])
-    .filter(it => it && it.title && it.summary && bands.includes(it.band) && /^https?:\/\//.test(it.url || ''))
+    .filter(it => it && it.title && it.summary && bands.includes(it.band) && /^https?:\/\//.test(it.url || '') && !BLOCKED.test(it.url) && !/substack|newsletter/i.test(it.source || ''))
     .map(it => ({
       band: it.band,
       when: String(it.when || '').slice(0, 40),
@@ -164,7 +167,9 @@ async function main() {
     const prev = old.categories && old.categories[cat.id];
     const prevTime = prev && Date.parse(prev.updatedAt || old.updated || '');
     const fresh = prev && prev.items && prev.items.length >= 6 && prevTime && (Date.now() - prevTime) < 3 * 24 * 3600 * 1000;
-    if (fresh && process.env.FORCE_ALL !== '1') {
+    // The Monday schedule always refreshes every button; hand-run updates skip fresh ones.
+    const forceAll = process.env.FORCE_ALL === '1' || process.env.GITHUB_EVENT_NAME === 'schedule';
+    if (fresh && !forceAll) {
       out.categories[cat.id] = prev;
       (prev.items || []).forEach(it => used.push(it.title));
       console.log(`${cat.name}: already fresh, skipping`);
