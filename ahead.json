@@ -1,6 +1,767 @@
 {
-  "updated": "",
-  "checked": "",
-  "bands": ["This Month", "Next 3 Months", "Next 6 Months", "Next Year", "2 to 3 Years", "3 to 5 Years"],
-  "categories": {}
+  "updated": "2026-12-11T01:36:55.043Z",
+  "checked": "December 10, 2026",
+  "bands": [
+    "This Month",
+    "Next 3 Months",
+    "Next 6 Months",
+    "Next Year",
+    "2 to 3 Years",
+    "3 to 5 Years"
+  ],
+  "categories": {
+    "science": {
+      "name": "Science",
+      "checked": "December 10, 2026",
+      "items": [
+        {
+          "band": "This Month",
+          "when": "December 2026",
+          "title": "Europe's Hera probe takes its closest look at the asteroid DART hit",
+          "sure": "Confirmed",
+          "summary": "In December, ESA's Hera spacecraft is scheduled to move to about 13 kilometers (8 miles) from the asteroid Dimorphos to take sharper pictures. By tracking the tiny \"wobble\" Dimorphos causes in its larger partner Didymos, Hera will work out Dimorphos' **mass**.\n\nHera went to check the damage left when NASA's DART spacecraft slammed into the space rock. This is scientists' first chance to study the aftermath in detail and refine ways to deflect an asteroid headed for Earth. The **planetary defense** test now moves into its measuring phase.",
+          "why": "If an asteroid ever threatened Earth, we would want to know a nudge works and how hard to push. Hera's measurements turn a one-off crash into **reliable data** that future asteroid-defense plans can be built on.",
+          "terms": [
+            {
+              "term": "Planetary defense",
+              "meaning": "Efforts to spot dangerous asteroids early and find ways to steer them away from Earth."
+            },
+            {
+              "term": "Binary asteroid",
+              "meaning": "Two space rocks that orbit each other, like Didymos and its small moon Dimorphos."
+            }
+          ],
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/11/25/science/hera-mission-dimorphos-asteroid-arrival-images"
+        },
+        {
+          "band": "This Month",
+          "when": "December 2026",
+          "title": "BepiColombo's two Mercury orbiters split up to explore separately",
+          "sure": "Confirmed",
+          "summary": "After entering orbit around Mercury on 21 November 2026, the two halves of the European-Japanese BepiColombo craft, MPO and Mio, were set to separate on 9-10 December 2026. Each then enters its own **polar orbit** around the planet.\n\nA thruster problem in 2024 delayed the arrival from late 2025 to November 2026. Orbit adjustments and instrument checks continue through March, and science work is expected to begin in April 2027. That date is the next big milestone to watch.",
+          "why": "Mercury is the least-explored rocky planet, and its secrets help explain how Earth-like worlds form. Two spacecraft studying it together should give the clearest **map of Mercury's surface**, interior and magnetic field to date.",
+          "terms": [
+            {
+              "term": "Polar orbit",
+              "meaning": "A path that circles a planet over its north and south poles, so the spacecraft eventually sees the whole surface."
+            },
+            {
+              "term": "Magnetosphere",
+              "meaning": "The region around a planet shaped by its magnetic field."
+            }
+          ],
+          "source": "ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "Late January 2027",
+          "title": "NASA's Aspera ultraviolet satellite aims to see the 'missing' gas around galaxies",
+          "sure": "Likely",
+          "summary": "Aspera is in final preparation for launch, scheduled for no earlier than January 29, 2027, as the main payload on a Rocket Lab Electron rocket from New Zealand. It carries an ultraviolet telescope to study hot gas in the space between galaxies.\n\nThe University of Arizona-led smallsat will map warm-hot gas around nearby galaxies, a first for a NASA astrophysics mission. It also shows how small, science-first satellites can be built quickly at a fraction of the cost of big observatories. As with any launch, the date could slip.",
+          "why": "Galaxies seem to be missing a large share of their ordinary matter, and this gas may be where it hides. Finding it would help explain how **galaxies** grow and form stars, and a successful low-cost mission could make **space science** cheaper and faster.",
+          "terms": [
+            {
+              "term": "Circumgalactic medium",
+              "meaning": "The huge halo of thin gas surrounding a galaxy, outside its stars."
+            },
+            {
+              "term": "Smallsat",
+              "meaning": "A small, low-cost satellite, often about the size of a refrigerator or smaller."
+            }
+          ],
+          "source": "NASA Science",
+          "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/dgce-sig-seminar-22-oct-2026/"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "Early 2027",
+          "title": "China's Chang'e-7 heads to the Moon's south pole to hunt for water ice",
+          "sure": "Likely",
+          "summary": "China delayed the launch of its Chang'e 7 lunar mission until 2027 after the planned August 2026 window was missed. One space calendar lists an estimated date of February 1, 2027, but China typically doesn't announce launch dates in advance, so treat this as a best guess.\n\nThe mission includes an orbiter and a lander carrying a rover and a novel \"hopping\" robot. It aims to land near Shackleton Crater at the Moon's south pole. The goal is to look for **water ice** in permanently shadowed craters.",
+          "why": "Water ice on the Moon could one day supply drinking water and rocket fuel for astronauts. Results will shape where future **lunar bases** are built and how nations plan long stays on the Moon.",
+          "terms": [
+            {
+              "term": "Lunar south pole",
+              "meaning": "The Moon's southern tip, where some crater floors never get sunlight and may hold frozen water."
+            },
+            {
+              "term": "Hopper",
+              "meaning": "A small robot that moves by jumping, letting it reach spots a wheeled rover cannot."
+            }
+          ],
+          "source": "Space Calendar",
+          "url": "https://spacecalendar.com/"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "April 2027",
+          "title": "ESA's PLATO telescope launches to hunt for Earth-like planets",
+          "sure": "Likely",
+          "summary": "ESA lists Plato's launch as planned for April 2027 on an Ariane 6 rocket from French Guiana. Earlier ESA pages and news reports gave dates from January to March 2027, so the date has moved before and could again.\n\nPlato will use 26 cameras to study rocky exoplanets in orbits up to the habitable zone of Sun-like stars. It will watch at least 200,000 stars from 1.5 million kilometres away.",
+          "why": "Plato is built to answer a very human question: how common are planets like Earth around stars like our Sun? Its **planet catalog** will guide where powerful telescopes look next for signs of **habitable worlds**.",
+          "terms": [
+            {
+              "term": "Exoplanet",
+              "meaning": "A planet that orbits a star other than our Sun."
+            },
+            {
+              "term": "Habitable zone",
+              "meaning": "The range of distances from a star where a planet could have liquid water on its surface."
+            }
+          ],
+          "source": "ESA",
+          "url": "https://www.esa.int/missions/about-us/directorates/science/plato"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "Mid-2027",
+          "title": "Artemis III flight to test Moon-lander docking in Earth orbit",
+          "sure": "Likely",
+          "summary": "NASA's Artemis III is listed for mid-2027, sending four astronauts into low-Earth orbit to rendezvous with one or both commercial human landing systems from Blue Origin and SpaceX. It is part of a revamped plan announced in February.\n\nThe date is still listed as to be determined. The flight is a **test run** close to home, practicing the docking steps needed before astronauts try a Moon landing on a later mission.",
+          "why": "Returning people to the Moon depends on safely linking up crew capsules and landers. Success here would keep the **Moon-landing** schedule on track and test technology for future **deep-space** trips.",
+          "terms": [
+            {
+              "term": "Human landing system",
+              "meaning": "The spacecraft that carries astronauts from lunar orbit down to the Moon's surface and back up."
+            },
+            {
+              "term": "Low-Earth orbit",
+              "meaning": "A path a few hundred miles above Earth, where the International Space Station flies."
+            }
+          ],
+          "source": "Florida Today (via Yahoo)",
+          "url": "https://www.yahoo.com/news/science/articles/space-coast-launch-schedule-212000480.html"
+        },
+        {
+          "band": "Next Year",
+          "when": "August 2027",
+          "title": "NASA's Lucy probe flies past Jupiter Trojan asteroid Eurybates and its moon",
+          "sure": "Likely",
+          "summary": "NASA's Lucy mission is listed to fly past the Trojan asteroid Eurybates and its small moon Queta on August 12, 2027. It will be Lucy's first flyby of a Jupiter Trojan.\n\nTrojans are ancient rocky bodies that share Jupiter's orbit. They are thought to be leftover building blocks from the early solar system. The date comes from a launch-event listing, so check NASA for updates as it nears.",
+          "why": "These asteroids are like time capsules from when the planets formed. Close-up images could help explain how our **solar system** took shape and where **Earth's ingredients** came from.",
+          "terms": [
+            {
+              "term": "Trojan asteroids",
+              "meaning": "Swarms of rocky bodies that travel in the same orbit as Jupiter, ahead of and behind the planet."
+            },
+            {
+              "term": "Flyby",
+              "meaning": "A close pass by a spacecraft that studies a target without stopping or orbiting."
+            }
+          ],
+          "source": "Looking Forward To",
+          "url": "https://lookingforwardto.com/playlist/upcoming-2027-space-events"
+        },
+        {
+          "band": "Next Year",
+          "when": "November 2027",
+          "title": "China's Tianwen-2 asteroid samples due back on Earth",
+          "sure": "Likely",
+          "summary": "China's Tianwen-2 was to reach the near-Earth asteroid Kamo'oalewa in mid-2026, try to collect samples, and bring them home in late 2027. One mission summary lists a November 2027 sample-return phase.\n\nKamo'oalewa is a small body that may be a piece of the Moon. Returned samples would let labs on Earth test that idea directly. Sample returns are tricky, so timing can shift.",
+          "why": "Studying real asteroid dust in labs reveals what these rocks are made of and how they formed. It also helps scientists understand **asteroids** that could one day cross Earth's path and teaches us about **early solar system** history.",
+          "terms": [
+            {
+              "term": "Sample return",
+              "meaning": "A mission that collects material from space and brings it back to Earth for lab study."
+            },
+            {
+              "term": "Near-Earth asteroid",
+              "meaning": "An asteroid whose orbit brings it relatively close to Earth's path around the Sun."
+            }
+          ],
+          "source": "New Space Economy",
+          "url": "https://newspaceeconomy.ca/2026/05/27/which-global-space-exploration-missions-are-planned-for-2026-and-2027/"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "July 2028",
+          "title": "NASA's Dragonfly rotorcraft launches toward Saturn's moon Titan",
+          "sure": "Expert Forecast",
+          "summary": "NASA has authorized the Dragonfly team to proceed toward a July 2028 launch. It will ride a SpaceX Falcon Heavy during a window from July 5 to July 25, 2028.\n\nAfter arriving in 2034, Dragonfly will fly between locations on Titan, searching for clues about prebiotic chemistry, the chemistry that came before biology. Powered by a nuclear battery, it will explore for a nominal three-year mission.",
+          "why": "Titan has thick air, lakes of liquid methane and rich organic chemistry, a bit like a frozen version of early Earth. Dragonfly could show how the **ingredients of life** form and whether they could arise elsewhere, and it will be the first **aircraft** to fly on another moon.",
+          "terms": [
+            {
+              "term": "Rotorcraft",
+              "meaning": "A flying vehicle that uses spinning rotors to lift off, like a drone or helicopter."
+            },
+            {
+              "term": "Prebiotic chemistry",
+              "meaning": "Chemical reactions that happen before life appears and may lead to it."
+            }
+          ],
+          "source": "Johns Hopkins Applied Physics Laboratory",
+          "url": "https://www.jhuapl.edu/news/news-releases/240417-nasa-confirms-apl-led-dragonfly-mission-to-saturn-moon-titan"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "By 2029",
+          "title": "IBM aims to deliver 'Starling,' a large error-corrected quantum computer",
+          "sure": "Expert Forecast",
+          "summary": "IBM says it will deliver Quantum Starling by 2029, a machine meant to run circuits of 100 million quantum gates on 200 logical qubits. In 2028, Starling is to demonstrate a technique called magic state injection across multiple modules.\n\nIt will be housed in a new IBM quantum data center in Poughkeepsie, New York. This is a company roadmap, not a finished product, and independent reviewers note it is still an ambitious engineering goal.",
+          "why": "Today's quantum computers make too many errors to be broadly useful. An **error-corrected** machine could one day speed up work in **chemistry and materials** research, such as designing better batteries or medicines.",
+          "terms": [
+            {
+              "term": "Logical qubit",
+              "meaning": "A more reliable unit of quantum information built from many fragile physical qubits that check each other for errors."
+            },
+            {
+              "term": "Fault-tolerant",
+              "meaning": "Able to keep working correctly even when small errors occur."
+            }
+          ],
+          "source": "IBM Quantum",
+          "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "April 2030",
+          "title": "NASA's Europa Clipper arrives at Jupiter to study an ocean moon",
+          "sure": "Expert Forecast",
+          "summary": "Europa Clipper is traveling 1.8 billion miles to reach Jupiter in April 2030. It completed an Earth flyby on Dec. 3, 2026, a gravity boost on its way to Jupiter.\n\nThe spacecraft will orbit Jupiter and conduct 49 close flybys of Europa. It is the first mission designed to study Europa in detail. The arrival date is fixed by the spacecraft's flight path.",
+          "why": "Scientists think a salty ocean lies under Europa's ice, and it may be one of the best places beyond Earth to look for **habitable conditions**. The mission could shift our thinking about whether **life** is common in the universe.",
+          "terms": [
+            {
+              "term": "Gravity assist",
+              "meaning": "Using a planet's gravity to change a spacecraft's speed or direction without extra fuel."
+            },
+            {
+              "term": "Flyby",
+              "meaning": "A close pass by a spacecraft that studies a target without stopping or orbiting."
+            }
+          ],
+          "source": "NASA Science",
+          "url": "https://science.nasa.gov/mission/europa-clipper/"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "June 2030",
+          "title": "CERN's upgraded Large Hadron Collider restarts as the High-Luminosity LHC",
+          "sure": "Expert Forecast",
+          "summary": "CERN plans to start up the High-Luminosity LHC (Run 4) in June 2030. The collider logged its final collision of the current run on June 27, 2026, and entered a four-year shutdown to install the upgrade.\n\nThe upgrade increases the number of collisions in the LHC experiments. The schedule has already slipped by about a year, to June 2030.",
+          "why": "More collisions mean physicists can study the **Higgs boson** and other rare events much more closely. The work is basic research, but past particle-physics tools have led to everyday advances such as **medical imaging** and the World Wide Web.",
+          "terms": [
+            {
+              "term": "Luminosity",
+              "meaning": "A measure of how many particle collisions a collider produces; higher means more data."
+            },
+            {
+              "term": "Higgs boson",
+              "meaning": "A particle linked to the field that gives other particles their mass, discovered at the LHC in 2012."
+            }
+          ],
+          "source": "CERN",
+          "url": "https://home.cern/new-schedule-cerns-accelerators/"
+        }
+      ]
+    },
+    "medical": {
+      "name": "Medical",
+      "checked": "December 10, 2026",
+      "items": [
+        {
+          "band": "This Month",
+          "when": "December 22, 2026",
+          "title": "FDA decision on lorundrostat, a new pill for hard-to-control high blood pressure",
+          "sure": "Confirmed",
+          "summary": "The FDA has set **December 22, 2026** as its target date to decide on lorundrostat. It is a once-a-day pill for adults whose blood pressure stays high even on other medicines. It would be taken together with those other drugs.\n\nThe maker, Mineralys, says it has finished six late-stage trials. In one large trial, 46% of people with **uncontrolled or resistant** high blood pressure who took the 50 mg dose reached the guideline target of under 130 at week 12. The company says its launch plans are on track. A target date is not a guarantee, because the FDA can approve, reject or extend its review.",
+          "why": "Millions of Americans have blood pressure that stays high despite treatment. A new type of pill could give them and their doctors another **option** if it is approved. Better blood pressure control lowers the long-term risk of heart attack and stroke.",
+          "terms": [
+            {
+              "term": "Resistant hypertension",
+              "meaning": "High blood pressure that stays above goal even when a person takes several different blood pressure medicines."
+            },
+            {
+              "term": "PDUFA target date",
+              "meaning": "The date by which the FDA aims to make a decision on a drug application. It can sometimes be extended."
+            }
+          ],
+          "source": "Mineralys Therapeutics (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001933414/000193341426000142/mlys2026q38kex991.htm"
+        },
+        {
+          "band": "This Month",
+          "when": "December 23, 2026",
+          "title": "FDA decision on anito-cel, a cell therapy for multiple myeloma",
+          "sure": "Confirmed",
+          "summary": "The FDA is due to decide on Gilead's anito-cel (anitocabtagene autoleucel) for **multiple myeloma** on December 23, 2026. Multiple myeloma is a cancer of the bone marrow's plasma cells. Anito-cel is a CAR-T therapy, which is a personalized treatment made from a patient's own immune cells.\n\nFDA calendars list the date as December 23. CAR-T treatments are made individually for each patient. They are usually given to people whose cancer has come back or stopped responding to other medicines. As with all target dates, the FDA could approve, ask for more information, or extend the review.",
+          "why": "An approval would give people with a hard-to-treat blood cancer another **one-time** treatment option. It would also show that this kind of **cell therapy** is still moving into regular care.",
+          "terms": [
+            {
+              "term": "CAR-T therapy",
+              "meaning": "A treatment in which a patient's own immune cells are collected, changed in a lab to attack cancer, and then given back."
+            },
+            {
+              "term": "Multiple myeloma",
+              "meaning": "A cancer that starts in plasma cells, a type of white blood cell found in bone marrow."
+            }
+          ],
+          "source": "BiopharmaWatch",
+          "url": "https://biopharmawatch.substack.com/p/fda-calendar-q4-2026-key-pdufa-dates"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "January 1, 2027",
+          "title": "Medicare's second round of negotiated drug prices begins, including Ozempic and Wegovy",
+          "sure": "Confirmed",
+          "summary": "On **January 1, 2027**, Medicare's negotiated prices for 15 more prescription drugs take effect. The list includes Ozempic, Rybelsus and Wegovy. The negotiated price for these three semaglutide drugs is $274 for a 30-day supply, down from a 2024 list price of $959, according to CMS.\n\nThe program was created by the Inflation Reduction Act of 2022. It lets Medicare bargain directly with drug makers over high-cost brand-name drugs. The first 10 negotiated prices began on January 1, 2026. How much any one person saves still depends on their plan.",
+          "why": "People with Medicare drug coverage may see lower **costs** at the pharmacy counter for these 15 medicines. The negotiated price applies automatically, but your own copay depends on your **plan**. It is worth checking your plan's 2027 drug list.",
+          "terms": [
+            {
+              "term": "Maximum fair price",
+              "meaning": "The top price Medicare plans and pharmacies will pay for a drug after the government negotiation."
+            },
+            {
+              "term": "Part D",
+              "meaning": "The part of Medicare that helps pay for prescription drugs you pick up at a pharmacy."
+            }
+          ],
+          "source": "MedicareGuide.com",
+          "url": "https://medicareguide.com/medicare-drug-price-cuts-2027"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "March 10, 2027",
+          "title": "FDA decision on lonvo-z, a possible one-time CRISPR treatment for hereditary angioedema",
+          "sure": "Confirmed",
+          "summary": "The FDA has set **March 10, 2027** as its target date to decide on Intellia's lonvo-z. It is a gene-editing treatment for hereditary angioedema, a rare genetic condition that causes sudden swelling attacks. The application covers people aged 16 and older with type 1 or type 2 of the condition.\n\nThe FDA granted the application priority review. Intellia says the agency is not currently planning an advisory committee meeting. If approved, the company says it could become the first one-time treatment for the condition.",
+          "why": "People with this condition now rely on ongoing medicines to prevent or treat attacks. A single treatment that edits genes could change that routine. An approval would also be a major step for **CRISPR** medicines moving into everyday **care**.",
+          "terms": [
+            {
+              "term": "CRISPR",
+              "meaning": "A gene-editing tool that can make precise changes to DNA inside the body's cells."
+            },
+            {
+              "term": "Priority review",
+              "meaning": "A faster FDA review track, aiming for a decision in about six months, for treatments that may offer a major advance."
+            }
+          ],
+          "source": "Regards of Wall Street (citing Intellia press release)",
+          "url": "https://www.regardsofwallstreet.com/tools/fda-calendar"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "March 16, 2027",
+          "title": "FDA decision on Anaphylm, an epinephrine film placed under the tongue",
+          "sure": "Confirmed",
+          "summary": "The FDA accepted a resubmitted application for Anaphylm (dibutepinephrine), a needle-free **epinephrine** film. The film dissolves under the tongue, and the new decision date is March 16, 2027. It is meant for emergency treatment of severe allergic reactions (anaphylaxis).\n\nThe resubmission includes a new study of revised packaging and instructions. In that study, the median time to open the pouch fell to 3 seconds, compared with 17 seconds in the earlier study. Fewer people had trouble opening it or placing it correctly. The company is preparing for a possible launch while the review continues.",
+          "why": "Today's emergency epinephrine usually comes as an injector. People who fear needles, and caregivers, may find a **needle-free** option easier to carry and use. It could also help people **act faster** in an emergency.",
+          "terms": [
+            {
+              "term": "Anaphylaxis",
+              "meaning": "A sudden, severe allergic reaction that can be life-threatening and needs emergency treatment."
+            },
+            {
+              "term": "Sublingual",
+              "meaning": "Placed under the tongue so the medicine is absorbed through the lining of the mouth."
+            }
+          ],
+          "source": "Contemporary Pediatrics",
+          "url": "https://www.contemporarypediatrics.com/view/fda-sets-new-pdufa-date-for-anaphylm-for-type-i-allergic-reactions"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "May 1, 2027",
+          "title": "FDA decision on a gene therapy for Huntington's disease (AMT-130)",
+          "sure": "Confirmed",
+          "summary": "The FDA accepted uniQure's application for AMT-130 (ifezuntirgene inilparvovec) with **priority review**. The target decision date is May 1, 2027. If approved, the company says it would be the first treatment to slow the underlying course of Huntington's disease. The therapy is given once, directly into the brain, during a complex neurosurgical procedure.\n\nThe application asks for **accelerated approval**. It is based on 36-month results from an early-stage study, compared with an outside group of patients. The FDA has said it tentatively plans an advisory committee meeting. A larger confirmatory trial of about 200 patients is planned.",
+          "why": "Huntington's disease is an inherited brain disorder with no treatment that slows it down. A first approved gene therapy would be a milestone for families affected by it. It could also show how the FDA weighs **early evidence** for rare, serious **diseases**.",
+          "terms": [
+            {
+              "term": "Accelerated approval",
+              "meaning": "An FDA pathway that can approve a drug earlier based on promising signs, as long as the company later confirms the benefit in further studies."
+            },
+            {
+              "term": "Gene therapy",
+              "meaning": "A treatment that works by changing how genes behave in the body's cells."
+            }
+          ],
+          "source": "uniQure (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/02/3393020/0/en/uniqure-announces-fda-acceptance-and-priority-review-of-the-biologics-license-application-for-ifezuntirgene-inilparvovec-for-the-treatment-of-huntington-s-disease.html"
+        },
+        {
+          "band": "Next Year",
+          "when": "September 17, 2027",
+          "title": "FDA decision on azetukalner, an experimental medicine for focal seizures",
+          "sure": "Confirmed",
+          "summary": "The FDA accepted Xenon Pharmaceuticals' application for azetukalner to treat **focal seizures**. It set a target decision date of September 17, 2027. The application is on a standard review, which usually takes about ten months after the FDA's filing check.\n\nFocal seizures start in one area of the brain and are among the most common types of epilepsy seizure. Many people keep having seizures even after trying several medicines. The FDA could approve the drug, ask for more data, or extend the review.",
+          "why": "People who still have seizures despite treatment are always looking for new **options**. An approval could give them and their neurologists another medicine to try. Fewer seizures can mean greater **independence** and safety in daily life.",
+          "terms": [
+            {
+              "term": "Focal seizure",
+              "meaning": "A seizure that begins in one part of the brain rather than both sides at once."
+            },
+            {
+              "term": "Standard review",
+              "meaning": "The FDA's usual review path, with a decision goal about ten months after the filing check."
+            }
+          ],
+          "source": "Merlin Trader (biotech catalyst calendar)",
+          "url": "https://www.merlintrader.com/free-catalyst-calendar/"
+        },
+        {
+          "band": "Next Year",
+          "when": "September 29, 2027",
+          "title": "FDA decision on Viaskin Peanut, a skin patch for children's peanut allergy",
+          "sure": "Confirmed",
+          "summary": "The FDA accepted DBV Technologies' application for the Viaskin **Peanut patch** for children aged 4 to 7. It set a target decision date of September 29, 2027. The agency chose a standard review rather than the faster priority review the company had requested.\n\nThe patch is designed to help the body slowly build tolerance to peanut through the skin. The application was submitted on September 29, 2026. That date is 12 months before the decision date, which covers the filing check plus a ten-month review.",
+          "why": "Peanut allergy is a common cause of severe reactions in children, and families must avoid peanut constantly. A patch that could reduce the risk of reactions from **accidental exposure** would be a new kind of option. It could ease daily **worry** for parents.",
+          "terms": [
+            {
+              "term": "Immunotherapy",
+              "meaning": "A treatment that trains the immune system to react less (or differently) to something, such as an allergen."
+            },
+            {
+              "term": "BLA",
+              "meaning": "Biologics License Application, the request a company files to get FDA approval for a biological product."
+            }
+          ],
+          "source": "Biotech Distilled",
+          "url": "https://biotechdistilled.substack.com/p/update-dbv-technologies-dbvt-accepted"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "2028",
+          "title": "Results due from AHEAD 3-45, a trial of Leqembi to prevent Alzheimer's",
+          "sure": "Expert Forecast",
+          "summary": "The AHEAD 3-45 study is testing whether the antibody drug lecanemab (Leqembi) can help **prevent** Alzheimer's disease in people who have no symptoms yet but have early signs of amyloid in the brain. Science magazine reports the trial is set to produce results in **2028**.\n\nLeqembi is already approved for people with early symptoms of Alzheimer's. A companion study, TRAILBLAZER-3, is testing another drug, donanemab, in people with no symptoms. Together they will show whether treating the disease before symptoms appear delays memory problems.",
+          "why": "If these prevention trials succeed, Alzheimer's care could shift from treating memory loss to **stopping** it before it starts. That would raise the value of **blood tests** that spot early signs. It would also lead to new decisions for healthy older adults and their doctors.",
+          "terms": [
+            {
+              "term": "Amyloid",
+              "meaning": "A sticky protein that builds up in the brain in Alzheimer's disease."
+            },
+            {
+              "term": "Biomarker",
+              "meaning": "A measurable sign in the body, such as a protein in the blood, that points to a disease or its risk."
+            }
+          ],
+          "source": "Science",
+          "url": "https://www.science.org/content/article/alzheimer-s-blood-test-getting-popular-who-really-needs-it"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "2029",
+          "title": "NIH's universal flu vaccine platform targets FDA approval",
+          "sure": "Expert Forecast",
+          "summary": "HHS and NIH launched \"Generation Gold Standard,\" a government-owned vaccine platform that uses whole viruses made inactive with a chemical called **BPL**. Their published plan targets FDA approval of a universal flu vaccine in **2029**, with clinical trials scheduled to start in 2026. The nasal flu vaccine BPL-1357, already in advanced trials, is also expected to reach FDA review by 2029.\n\nThe idea is to protect against many flu strains, not just the ones chosen each year. The nasal version is also designed to block the spread of the virus. Some outside experts have noted that scientists have chased a universal flu vaccine for decades without success. The 2029 date is a goal, and it depends on the vaccine proving safe and effective.",
+          "why": "A vaccine that works across many flu strains could mean fewer yearly guesses about which strains to target. It could also give better protection in years when the seasonal shot matches poorly, or when a new **pandemic** flu appears. Success is not guaranteed, so this is one to **watch**.",
+          "terms": [
+            {
+              "term": "Universal flu vaccine",
+              "meaning": "A vaccine meant to protect against many types of flu virus, including new ones, for longer than a single season."
+            },
+            {
+              "term": "Inactivated whole-virus vaccine",
+              "meaning": "A vaccine made from a complete virus that has been treated so it can no longer cause infection."
+            }
+          ],
+          "source": "National Institutes of Health (NIH)",
+          "url": "https://www.nih.gov/news-events/news-releases/hhs-nih-launch-next-generation-universal-vaccine-platform-pandemic-prone-viruses"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "Around 2029–2030",
+          "title": "Roche's brain-shuttle Alzheimer's antibody could reach FDA filing",
+          "sure": "Expert Forecast",
+          "summary": "Roche's trontinemab is an Alzheimer's antibody built with a \"**brain shuttle**\" to carry more of the drug across the blood-brain barrier. Two large Phase 3 trials, TRONTIER 1 and 2, began enrolling in late 2025 with about 800 people each. Results are expected around 2028.\n\nOne published overview says that if the trials confirm the earlier findings, a **regulatory submission** could come toward the end of the decade. In an earlier study, about 91% of people on a 3.6 mg/kg dose cleared amyloid plaques on scans within 28 weeks. Larger trials must still show whether this means better results for patients.",
+          "why": "Current Alzheimer's antibodies slow decline modestly and can cause brain swelling. A shuttle that delivers more drug to the brain could mean **stronger** effects or **fewer side effects**. Neither is proven yet, so the answer depends on these trials.",
+          "terms": [
+            {
+              "term": "Blood-brain barrier",
+              "meaning": "A protective filter around the brain that blocks many substances, including most large drugs, from getting in."
+            },
+            {
+              "term": "Phase 3 trial",
+              "meaning": "A large late-stage study that tests whether a treatment works and is safe, usually needed before FDA approval."
+            }
+          ],
+          "source": "Los Altos Neurology",
+          "url": "https://losaltosneurology.com/2026/07/06/summer-2026-alzheimers-disease-updates/"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "2030–2032",
+          "title": "Final results due from the NHS-Galleri multi-cancer blood test trial",
+          "sure": "Expert Forecast",
+          "summary": "NHS-Galleri is described as the largest cancer screening trial ever run. It randomized about 140,000 people aged 50 to 77 to either the Galleri **blood test** or standard care. Early results on cancer stage began reporting in 2025. Final data on whether the test reduces **cancer deaths** are expected between 2030 and 2032.\n\nThe Galleri test looks for signals from many cancers in a single blood sample. These multi-cancer early detection tests are not yet a standard screening tool. This trial is meant to show whether finding cancers earlier actually saves lives. The trial is run in the UK, but its results will matter around the world.",
+          "why": "If the trial shows fewer deaths, a simple blood draw could one day be added to routine check-ups. That could catch cancers that have no regular **screening** today. If it does not, doctors will have a clearer reason to be **cautious** about these tests.",
+          "terms": [
+            {
+              "term": "Multi-cancer early detection test",
+              "meaning": "A blood test designed to look for signs of many different cancers at once, before symptoms appear."
+            },
+            {
+              "term": "Randomized trial",
+              "meaning": "A study in which people are assigned by chance to different groups so the groups can be compared fairly."
+            }
+          ],
+          "source": "LightHope (Future of Cancer Care in 2030)",
+          "url": "https://ccc.lighthope.ai/insights/future-cancer-care-2030-ai-precision-medicine-prevention/"
+        }
+      ]
+    },
+    "technology": {
+      "name": "Technology",
+      "checked": "December 10, 2026",
+      "items": [
+        {
+          "band": "This Month",
+          "when": "December 2026",
+          "title": "BMW starts building next-generation EV batteries in South Carolina",
+          "sure": "Confirmed",
+          "summary": "BMW's Woodruff plant in South Carolina is due to begin series production of Gen6 high-voltage batteries for the fully electric iX5 in December 2026. BMW cited digital twins, VR and robotics aimed at zero-defect assembly and lower CO2e.\n\nThe battery pack is the costliest part of an electric car. Building **batteries** in the same country as the cars means fewer long shipments and less exposure to trade disruptions. This is an announced company plan, so the exact start day could still shift slightly within the month.",
+          "why": "Making EV batteries closer to home can help keep **EV prices** steadier and supports factory jobs in the US. Newer battery designs also tend to bring **faster charging** and longer range to the cars you can actually buy.",
+          "terms": [
+            {
+              "term": "High-voltage battery",
+              "meaning": "The large main battery pack that powers an electric car's motors, as opposed to the small 12-volt battery that runs lights and accessories."
+            },
+            {
+              "term": "Digital twin",
+              "meaning": "A virtual copy of a factory or machine on a computer, used to test and improve a process before doing it for real."
+            }
+          ],
+          "source": "Battery-Tech Network",
+          "url": "https://battery-tech.net/batterytech-news-updates-2026-31/"
+        },
+        {
+          "band": "This Month",
+          "when": "By end of 2026",
+          "title": "Sodium-ion car batteries head toward wide availability",
+          "sure": "Likely",
+          "summary": "CATL, the world's largest EV battery maker, confirmed that its new sodium-ion battery will be ready for large-scale use by the end of 2026. The company said it will be used for battery swapping, passenger vehicles, commercial vehicles and energy storage.\n\nSodium is far more common and cheaper than lithium. Sodium cells currently pack less power per unit of weight than lithium ones, though CATL is targeting equivalence with standard lithium-iron-phosphate batteries by 2029. This is a company target rather than a fixed launch date.",
+          "why": "If **sodium-ion** batteries scale up, they could make EVs and home or grid storage **cheaper**, and they would rely less on scarce lithium. They also tend to cope better with cold weather, which could help in colder regions.",
+          "terms": [
+            {
+              "term": "Sodium-ion battery",
+              "meaning": "A rechargeable battery that uses sodium, a common ingredient in salt, instead of lithium to carry energy."
+            },
+            {
+              "term": "Energy density",
+              "meaning": "How much energy a battery stores for its weight. Higher density means longer range for the same weight."
+            }
+          ],
+          "source": "Electrek",
+          "url": "https://electrek.co/2025/12/29/ev-battery-leader-catl-launching-new-cell-technology-2026/"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "January 6–9, 2027",
+          "title": "CES 2027 opens in Las Vegas with its biggest car-tech show yet",
+          "sure": "Confirmed",
+          "summary": "CES 2027 runs from Wednesday, January 6 to Saturday, January 9, 2027 in Las Vegas, according to the Consumer Technology Association, which runs the show. LG, Intel, AMD, Hisense, Bosch and Kia hold press events on Tuesday, January 5.\n\nCES is the yearly preview of new TVs, laptops, chips, home gadgets and vehicles. Waymo co-CEO Tekedra Mawakana is among the confirmed keynote speakers. Many products shown there reach shops later in the year.",
+          "why": "CES is where you first see what you might be buying over the next year, from **TVs and laptops** to **smart home** devices and electric cars. It also shows which new ideas are close to real and which are still concepts.",
+          "terms": [
+            {
+              "term": "Keynote",
+              "meaning": "A headline speech by a company leader, usually used to reveal big plans or products."
+            },
+            {
+              "term": "Trade show",
+              "meaning": "A large event where companies show products to the press, partners and buyers, rather than selling directly to the public."
+            }
+          ],
+          "source": "The Shortcut",
+          "url": "https://www.theshortcut.com/p/ces"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "February 18, 2027",
+          "title": "EU rules on user-replaceable batteries in devices begin",
+          "sure": "Confirmed",
+          "summary": "Article 11 of the EU Battery Regulation requires that portable batteries built into products can be readily removed and replaced by the end user. It applies to devices placed on the EU market from 18 February 2027.\n\nThere is a wrinkle for phones. Smartphones and tablets have had their own requirements under the Ecodesign Regulation since 20 June 2025, and the European Commission's guidelines say those ecodesign rules prevail over Article 11 for these devices. The rule covers products sold in Europe, but big makers often design one product for many countries.",
+          "why": "Easier battery swaps could mean **longer-lived** gadgets, **cheaper repairs** and less electronic waste. Even if you do not live in Europe, the rule may shape how headphones, power tools and other devices are built.",
+          "terms": [
+            {
+              "term": "Portable battery",
+              "meaning": "A sealed battery under 5 kg that is not meant for a car or industry, such as the ones in phones, power tools and cordless vacuums."
+            },
+            {
+              "term": "Ecodesign",
+              "meaning": "Rules that make products last longer, use less energy and be easier to repair."
+            }
+          ],
+          "source": "phone-battery.eu",
+          "url": "https://www.phone-battery.eu/en/guide/eu-battery-regulation-replaceable-phone-battery-2027"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "June 1–4, 2027",
+          "title": "Computex Taipei 2027 spotlights robots, chips and smart vehicles",
+          "sure": "Confirmed",
+          "summary": "COMPUTEX Taipei returns June 1–4, 2027, after a record-breaking 2026 edition. The 2027 show plans Physical AI exhibits ranging from industrial robots and autonomous mobile robots to smart vehicles and next-gen mobility tech.\n\nComputex is one of the world's biggest computer-hardware shows, and Taiwan makes a large share of the world's chips and PC parts. Chip and PC companies often use it to announce products for the second half of the year.",
+          "why": "Computex gives an early look at the **laptops, chips and gadgets** you will see in shops later in 2027. It also shows how quickly **factory and delivery robots** are moving from demos into real use.",
+          "terms": [
+            {
+              "term": "Physical AI",
+              "meaning": "A term for machines such as robots and vehicles that sense and act in the real world, rather than only working on a screen."
+            },
+            {
+              "term": "Autonomous mobile robot",
+              "meaning": "A wheeled robot that finds its own way around a warehouse or factory without tracks or a human driver."
+            }
+          ],
+          "source": "COMPUTEX Taipei",
+          "url": "https://www.computextaipei.com.tw/en/news/035C3CADA83D9EAA/info.html"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "Around mid-2027",
+          "title": "Tesla plans to wind down Cybertruck production in Texas",
+          "sure": "Likely",
+          "summary": "In November 2026, Tesla announced it would wind down Cybertruck production at its Austin, Texas, factory starting around mid-2027. CNN noted it was not clear whether production would move elsewhere or end entirely.\n\nElon Musk said the move would free the line for a major ramp of the Cybercab robotaxi. The timing is Tesla's own plan and could change as the factory is retooled.",
+          "why": "This is a clear sign of carmakers shifting from **pickup trucks** toward **driverless ride-hailing** vehicles. It could affect which vehicles are built in the US and how soon robotaxis appear in more cities.",
+          "terms": [
+            {
+              "term": "Robotaxi",
+              "meaning": "A taxi that drives itself with no human driver, hailed through an app."
+            },
+            {
+              "term": "Wind down",
+              "meaning": "To gradually reduce and then stop making a product."
+            }
+          ],
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tesla_Cybertruck"
+        },
+        {
+          "band": "Next Year",
+          "when": "Second half of 2027",
+          "title": "Samsung SDI aims to start mass production of solid-state batteries",
+          "sure": "Likely",
+          "summary": "Battery-News reported on August 3, 2026 that Samsung SDI plans mass production of solid-state batteries in the second half of 2027 at its Ulsan plant in South Korea. No all-solid-state battery is in a car you can buy today.\n\nSolid-state batteries swap the liquid inside a normal battery for a solid material, which promises more range and better safety. Several companies target first limited production between 2026 and 2028, with mass-market adoption coming later. Dates like this often slip.",
+          "why": "If it works, **solid-state** cells could give EVs much longer range and quicker charging, and could make batteries less prone to fire. Early versions will likely be **expensive** and appear first in a few premium cars.",
+          "terms": [
+            {
+              "term": "Solid-state battery",
+              "meaning": "A battery that uses a solid material instead of a liquid to move electric charge between its two ends."
+            },
+            {
+              "term": "Mass production",
+              "meaning": "Making a product in large, steady volumes, not just in small test batches."
+            }
+          ],
+          "source": "The Word 360",
+          "url": "https://theword360.com/2026/10/05/solid-state-ev-batteries-launch-timeline-range-2026/"
+        },
+        {
+          "band": "Next Year",
+          "when": "2027",
+          "title": "SPARC fusion machine aims for first plasma and a net-energy test",
+          "sure": "Likely",
+          "summary": "Commonwealth Fusion Systems put its SPARC machine at about 80% complete in July 2026, with first plasma targeted for 2027. Its first goal is Q>1, meaning the fusion reaction produces more power than the heating power used to sustain the plasma.\n\nThat would not mean SPARC feeds electricity to the grid, but it would be an important foundation for commercial fusion. The first-plasma target has already slipped from 2025 to 2026 to 2027. Some reports say it could land late in 2027.",
+          "why": "Fusion is the same process that powers the Sun, and it could one day give **clean, steady power** without long-lived waste. A successful test would show that a **compact fusion** design is realistic, though power plants would still be years away.",
+          "terms": [
+            {
+              "term": "Plasma",
+              "meaning": "A super-hot gas in which atoms are split into charged particles. Fusion fuel must become plasma to react."
+            },
+            {
+              "term": "Q>1 (net energy gain)",
+              "meaning": "A result where the fusion reaction releases more energy than the heating energy put into the plasma."
+            }
+          ],
+          "source": "Nuclear News Network",
+          "url": "https://www.nuclearnewsnetwork.com/industry-trackers/fusion-energy-companies/cfs-sparc"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "2028",
+          "title": "Helion aims to switch on the first commercial fusion plant for Microsoft",
+          "sure": "Expert Forecast",
+          "summary": "Helion Energy began initial construction on Orion, which it says will be the world's first commercial fusion power plant, scheduled to provide electricity to Microsoft in 2028. Under a 2023 power purchase agreement, Helion must bring a fusion plant online by 2028 and reach at least 50 MW within a one-year ramp, with financial penalties if it falls short.\n\nThe plant is in Washington state. Helion has raised over $1.5 billion, but it has not published net-electricity data. Some secondary guides say full 50 MW output would not arrive until 2029-30, while Helion maintains 2028 for initial operations.",
+          "why": "If Helion hits the date, it would be the first time a **fusion plant** sells electricity to a customer. Even a small start would be a big proof point for **clean power** that could someday help run data centers and cities.",
+          "terms": [
+            {
+              "term": "Power purchase agreement",
+              "meaning": "A long-term contract in which a customer agrees to buy electricity from a power plant at set terms."
+            },
+            {
+              "term": "Megawatt (MW)",
+              "meaning": "A unit of power. One megawatt can supply roughly several hundred homes at a time."
+            }
+          ],
+          "source": "S&P Global",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/073025-helion-energy-breaks-ground-on-fusion-power-plant-slated-to-be-online-in-2028"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "2029",
+          "title": "IBM plans Starling, a large fault-tolerant quantum computer",
+          "sure": "Expert Forecast",
+          "summary": "Slated to launch in 2029, IBM Quantum Starling will be able to run quantum circuits with 100 million quantum operations on 200 logical qubits. By 2027, IBM's roadmap plans to link multiple processors into a larger machine with at least 1,000 programmable qubits.\n\nQuantum computers are very error-prone, so the key challenge is error correction. Starling is designed to fix its own mistakes while it computes. The application areas IBM points to, especially chemistry and materials simulation, are where fault-tolerant machines are expected to show value first.",
+          "why": "A working **fault-tolerant** quantum computer could speed up the design of new **batteries, medicines and materials**. It also pushes governments and banks to move to new security methods that quantum machines cannot break.",
+          "terms": [
+            {
+              "term": "Logical qubit",
+              "meaning": "A more reliable quantum bit built from many fragile physical qubits that work together to catch and fix errors."
+            },
+            {
+              "term": "Fault-tolerant",
+              "meaning": "Able to keep producing correct results even when parts of the system make errors."
+            }
+          ],
+          "source": "IBM Research",
+          "url": "https://research.ibm.com/blog/path-to-starling"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "Around 2030",
+          "title": "First commercial 6G networks are expected",
+          "sure": "Expert Forecast",
+          "summary": "A published fact sheet lists the 3GPP Release 21 Stage 1 freeze for March 2027, a decision on 6G spectrum at WRC-27 in October to November 2027, a final freeze in March 2029, and first commercial deployments around 2030. 6G is not a finished standard yet.\n\nStandards bodies are first agreeing on the rules so that phones, networks and chips from different companies work together. Radio frequencies must also be agreed worldwide. These steps come before any carrier can sell 6G.",
+          "why": "6G is aimed at **faster, more responsive** wireless service and better sensing for things like self-driving cars and factory robots. For most people, the first sign will be new **phones and networks** around the end of the decade, not an overnight change.",
+          "terms": [
+            {
+              "term": "3GPP",
+              "meaning": "The international group that writes the technical rulebook for mobile networks such as 4G, 5G and 6G."
+            },
+            {
+              "term": "Spectrum",
+              "meaning": "The radio frequencies that wireless signals travel on. Governments decide which services may use which ones."
+            }
+          ],
+          "source": "IoT Portal",
+          "url": "https://iotportal.co.uk/emerging-technology/understanding-6g-glossary/"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "After 2030",
+          "title": "Solid-state batteries expected to reach large-scale car use",
+          "sure": "Expert Forecast",
+          "summary": "The industry consensus timetable is semi-solid-state batteries in vehicles in 2026, small-batch all-solid-state production in 2027, and large-scale commercial adoption after 2030. BYD describes its plan as small-batch production in 2027 and large-scale production in 2030.\n\nThe steps in between are about proving the cells last, can be built consistently and can be made at a competitive cost. Analysts say 2027 is for trial production, with the real mass-market moment around 2030.",
+          "why": "Once solid-state cells are made in volume, they could bring **longer range**, **faster charging** and lower prices to ordinary electric cars, not only luxury models. That would help make EVs a simpler choice for more drivers.",
+          "terms": [
+            {
+              "term": "Semi-solid-state battery",
+              "meaning": "A middle step between today's liquid batteries and fully solid ones, with some liquid still inside."
+            },
+            {
+              "term": "Small-batch production",
+              "meaning": "Making a limited number of products to test quality and gather real-world data before building at scale."
+            }
+          ],
+          "source": "Shanghai Metals Market (SMM)",
+          "url": "https://news.metal.com/newscontent/104036672-catl-all-solid-state-battery-from-trl-4-to-small-batch-production-in-2027-smm-analysis"
+        }
+      ]
+    },
+    "ai": {
+      "name": "AI",
+      "checked": "",
+      "items": []
+    },
+    "world": {
+      "name": "Our World",
+      "checked": "",
+      "items": []
+    },
+    "wellbeing": {
+      "name": "Well-Being",
+      "checked": "",
+      "items": []
+    }
+  }
 }
