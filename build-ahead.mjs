@@ -28,7 +28,7 @@ function today() {
   return new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'America/New_York' });
 }
 
-function buildPrompt(cat) {
+function buildPrompt(cat, used) {
   return `Today is ${today()}. You are the researcher for "What's Next: Learn...Wow! News Ahead," a family-friendly learning website for curious adults in the United States.
 
 Category: ${cat.name} — ${cat.focus}.
@@ -45,6 +45,8 @@ Rules:
 - Every item must be backed by a real source you found in this search (an announced date, an official plan, a scheduled launch, a rule taking effect, a trial due to report, a published roadmap or expert report). Do not guess or invent anything.
 - Bands 1-4: use "Confirmed" if a date or event is officially set, "Likely" if it is planned or widely expected but not locked in.
 - Bands 5-6: use "Expert Forecast", based on published roadmaps, agency plans or expert reports.
+- Sources: prefer official sources (agencies, companies, journals, universities, event organizers) or major news outlets. Never use Wikipedia, stock-trading, investing-tip or biotech-catalyst calendar sites.
+- Do not repeat these items already covered in other categories: ${used.length ? used.join('; ') : 'none yet'}.
 - National or global topics, not local. No politics, elections, crime, war, or anything sexual, reproductive or graphic.
 - Write in plain English for a general adult reader. In "summary" and "why", wrap 2-3 key words in **double asterisks** to bold them.
 - "summary": 2 short paragraphs (separate them with a blank line) explaining what is expected and the background.
@@ -72,12 +74,12 @@ async function callClaude(messages) {
       messages
     })
   });
-  if (!res.ok) throw new Error(`API ${res.status}: ${await res.text()}`);
+  if (!res.ok) throw new Error(`API ${res.status}: ${(await res.text()).slice(0, 300)}`);
   return res.json();
 }
 
-async function research(cat) {
-  const messages = [{ role: 'user', content: buildPrompt(cat) }];
+async function research(cat, used) {
+  const messages = [{ role: 'user', content: buildPrompt(cat, used) }];
   let data = await callClaude(messages);
   // Long searches can pause; continue up to 3 times.
   for (let i = 0; i < 3 && data.stop_reason === 'pause_turn'; i++) {
@@ -114,21 +116,31 @@ async function main() {
   const out = { updated: new Date().toISOString(), checked: today(), bands: BANDS, categories: {} };
   let anyNew = false;
 
-  for (const cat of CATS) {
-    try {
-      console.log(`Researching ${cat.name}...`);
-      const items = await research(cat);
-      out.categories[cat.id] = { name: cat.name, checked: today(), items };
-      anyNew = true;
-      console.log(`  ${items.length} items`);
-    } catch (err) {
-      console.error(`  ${cat.name} failed: ${err.message}`);
-      if (old.categories && old.categories[cat.id]) {
-        out.categories[cat.id] = old.categories[cat.id];
-        console.log('  kept last week\'s items');
-      } else {
-        out.categories[cat.id] = { name: cat.name, checked: '', items: [] };
+  const used = [];
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  for (let c = 0; c < CATS.length; c++) {
+    const cat = CATS[c];
+    if (c > 0) await wait(60000); // pause between categories so we don't hit the per-minute limit
+    let items = null;
+    for (let attempt = 1; attempt <= 3 && !items; attempt++) {
+      try {
+        console.log(`Researching ${cat.name} (try ${attempt})...`);
+        items = await research(cat, used);
+        console.log(`  ${items.length} items`);
+      } catch (err) {
+        console.error(`  ${cat.name} try ${attempt} failed: ${err.message}`);
+        if (attempt < 3) await wait(90000);
       }
+    }
+    if (items) {
+      out.categories[cat.id] = { name: cat.name, checked: today(), items };
+      items.forEach(it => used.push(it.title));
+      anyNew = true;
+    } else if (old.categories && old.categories[cat.id] && old.categories[cat.id].items && old.categories[cat.id].items.length) {
+      out.categories[cat.id] = old.categories[cat.id];
+      console.log('  kept last week\'s items');
+    } else {
+      out.categories[cat.id] = { name: cat.name, checked: '', items: [] };
     }
   }
 

@@ -5,36 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What's Next: Learn...Wow! News Ahead</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Merriweather:wght@700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy1:#2155a8; --navy2:#13306b; --gold:#f2c35a; --line:rgba(160,195,255,.55);
+    --navy1:#5b2a9e; --navy2:#2a1060; --gold:#f2c35a; --line:rgba(205,175,255,.55);
     --card:#ffffff; --ink:#1b2440; --muted:#5d6a86;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0;background:transparent;font-family:Inter,Arial,sans-serif;color:#fff}
-  .box{background:linear-gradient(180deg,var(--navy1),var(--navy2));padding:34px 22px 30px;border-radius:0}
-  h1{font-family:Merriweather,Georgia,serif;font-weight:900;text-align:center;margin:0 0 6px;font-size:clamp(26px,5.6vw,42px);line-height:1.15}
+  .box{background:radial-gradient(ellipse at 50% 0%,#6d36b8 0%,var(--navy1) 35%,var(--navy2) 100%);padding:34px 22px 30px;border-radius:0}
+  h1{font-family:Fraunces,Merriweather,Georgia,serif;font-weight:800;color:#fbf6ea;text-align:center;margin:0 0 6px;font-size:clamp(26px,5.6vw,42px);line-height:1.15}
   h1 .gold{color:var(--gold)}
-  .sub{text-align:center;color:#cfe0ff;font-size:15px;margin:0 0 24px}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px;margin:0 auto}
-  .btn{background:rgba(255,255,255,.04);border:2px solid var(--line);border-radius:22px;color:#fff;padding:20px 10px;cursor:pointer;font:800 clamp(18px,3.6vw,26px) Inter,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px;transition:.2s}
-  .btn .ico{font-size:clamp(30px,6vw,40px);line-height:1}
+  .sub{text-align:center;color:#e2d4ff;font-size:15px;margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;max-width:1240px;margin:0 auto}
+  @media (max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:620px){.grid{grid-template-columns:1fr 1fr}}
+  .btn{background:rgba(255,255,255,.04);border:2px solid var(--line);border-radius:22px;color:#fff;padding:20px 10px;cursor:pointer;font:800 clamp(18px,2.2vw,24px) Inter,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px;transition:.2s}
+  .btn .ico{font-size:clamp(30px,3.4vw,40px);line-height:1}
   .btn:hover,.btn.active{background:rgba(242,195,90,.16);border-color:var(--gold)}
-  .panel{position:relative;display:none;max-width:900px;margin:22px auto 0;background:#0e2452;border:2px solid var(--gold);border-radius:20px;overflow:hidden}
+  .panel{position:relative;display:none;max-width:1000px;margin:22px auto 0;background:#1e0b47;border:2px solid var(--gold);border-radius:20px;overflow:hidden}
   .panel.open{display:block}
-  .phead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#0b1d43;border-bottom:1px solid rgba(255,255,255,.12)}
+  .phead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#170838;border-bottom:1px solid rgba(255,255,255,.12)}
   .ptitle{font:900 20px Merriweather,Georgia,serif}
-  .ptitle small{display:block;font:500 12px Inter,Arial,sans-serif;color:#b9cdf3;margin-top:3px}
+  .ptitle small{display:block;font:500 12px Inter,Arial,sans-serif;color:#d2bff5;margin-top:3px}
   .ctrls{display:flex;flex-wrap:wrap;gap:6px}
-  .ctrl{background:#1d3b7a;border:1px solid #3d63b3;color:#fff;border-radius:999px;padding:7px 12px;font:700 13px Inter,Arial,sans-serif;cursor:pointer}
-  .ctrl:hover{background:#2a4f9c}
-  .ctrl.on{background:var(--gold);color:#13306b;border-color:var(--gold)}
+  .ctrl{background:#3a1d78;border:1px solid #6a44b8;color:#fff;border-radius:999px;padding:7px 12px;font:700 13px Inter,Arial,sans-serif;cursor:pointer}
+  .ctrl:hover{background:#4c2a96}
+  .ctrl.on{background:var(--gold);color:#2a1060;border-color:var(--gold)}
   .scroller{height:540px;overflow-y:auto;padding:18px 16px 40px 16px;scroll-behavior:auto;-webkit-overflow-scrolling:touch}
   .tl{position:relative;padding-left:26px}
-  .tl:before{content:"";position:absolute;left:8px;top:6px;bottom:0;width:4px;border-radius:4px;background:linear-gradient(180deg,#f2c35a 0%,#f2c35a 20%,#9fb4dd 60%,#4c5f88 100%)}
+  .tl:before{content:"";position:absolute;left:8px;top:6px;bottom:0;width:4px;border-radius:4px;background:linear-gradient(180deg,#f2c35a 0%,#f2c35a 20%,#c2a9ea 60%,#6b5592 100%)}
   .band{position:relative;margin:6px 0 12px}
-  .band .dot{position:absolute;left:-26px;top:3px;width:20px;height:20px;border-radius:50%;border:4px solid #0e2452}
+  .band .dot{position:absolute;left:-26px;top:3px;width:20px;height:20px;border-radius:50%;border:4px solid #1e0b47}
   .band h2{margin:0;font:800 13px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
   .card{background:var(--card);color:var(--ink);border-radius:16px;padding:16px 16px 14px;margin:0 0 16px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
   .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
@@ -45,34 +47,34 @@
   .when{font:700 13px Inter,Arial,sans-serif;color:var(--muted)}
   .card h3{margin:0 0 8px;font:900 19px/1.3 Merriweather,Georgia,serif}
   .card p{margin:0 0 10px;font-size:15.5px;line-height:1.6}
-  .card strong{color:#13306b}
+  .card strong{color:#3d1a80}
   .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
   .src{font-size:11.5px;color:var(--muted)}
   .src a{color:var(--muted)}
-  .why{background:#13306b;color:#fff;border:0;border-radius:999px;padding:8px 14px;font:800 13px Inter,Arial,sans-serif;cursor:pointer}
-  .why:hover{background:#2155a8}
+  .why{background:#4a2196;color:#fff;border:0;border-radius:999px;padding:8px 14px;font:800 13px Inter,Arial,sans-serif;cursor:pointer}
+  .why:hover{background:#6331bd}
   .note{font-size:11.5px;color:#8a93a8;font-style:italic;margin-top:6px}
   /* fade as the timeline moves further out */
   .f0 .card{background:#ffffff}
-  .f1 .card{background:#fbfcff}
-  .f2 .card{background:#f5f7fc}
-  .f3 .card{background:#eef2f9}
-  .f4 .card{background:#e6ebf4}
-  .f5 .card{background:#dee4ef}
-  .end{text-align:center;color:#b9cdf3;font-size:14px;padding:10px 0 30px}
-  .empty{padding:40px 20px;text-align:center;color:#cfe0ff;font-size:16px;line-height:1.6}
+  .f1 .card{background:#fdfbff}
+  .f2 .card{background:#f8f4fe}
+  .f3 .card{background:#f2ecfc}
+  .f4 .card{background:#ebe3f8}
+  .f5 .card{background:#e4daf4}
+  .end{text-align:center;color:#d2bff5;font-size:14px;padding:10px 0 30px}
+  .empty{padding:40px 20px;text-align:center;color:#e2d4ff;font-size:16px;line-height:1.6}
   /* Why It Matters window */
-  .modal{position:absolute;inset:0;background:rgba(5,14,35,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:50}
+  .modal{position:absolute;inset:0;background:rgba(18,6,40,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:50}
   .modal.open{display:flex}
   .mbox{background:#fff;color:var(--ink);max-width:620px;width:100%;max-height:92%;overflow:auto;border-radius:20px;padding:22px;border-top:8px solid var(--gold)}
   .mbox .lbl{font:800 12px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a07400;margin-bottom:6px}
   .mbox h3{margin:0 0 12px;font:900 21px/1.3 Merriweather,Georgia,serif}
   .mbox p{font-size:16px;line-height:1.65;margin:0 0 14px}
-  .mbox strong{color:#13306b}
+  .mbox strong{color:#3d1a80}
   .terms{background:#f3f6fc;border-radius:14px;padding:12px 14px;margin:6px 0 16px}
-  .terms h4{margin:0 0 6px;font:800 13px Inter,Arial,sans-serif;color:#13306b;text-transform:uppercase;letter-spacing:.08em}
+  .terms h4{margin:0 0 6px;font:800 13px Inter,Arial,sans-serif;color:#3d1a80;text-transform:uppercase;letter-spacing:.08em}
   .terms div{font-size:15px;line-height:1.55;margin:4px 0}
-  .mclose{background:#13306b;color:#fff;border:0;border-radius:999px;padding:10px 20px;font:800 14px Inter,Arial,sans-serif;cursor:pointer}
+  .mclose{background:#4a2196;color:#fff;border:0;border-radius:999px;padding:10px 20px;font:800 14px Inter,Arial,sans-serif;cursor:pointer}
   @media (max-width:520px){
     .box{padding:28px 14px 24px}
     .grid{gap:12px}
@@ -83,7 +85,7 @@
 </head>
 <body>
 <div class="box">
-  <h1>What's Next:<br><span class="gold">Learn...Wow!</span> News Ahead</h1>
+  <h1>What's Next: <span class="gold">Learn...Wow!</span> News Ahead</h1>
   <p class="sub">Start with this month and scroll into the next 5 years.</p>
 
   <div class="grid" id="grid"></div>
@@ -122,8 +124,8 @@ const CATS = [
   {id:'wellbeing', name:'Well-Being', ico:'🌿'}
 ];
 const BANDS = ['This Month','Next 3 Months','Next 6 Months','Next Year','2 to 3 Years','3 to 5 Years'];
-const DOTS = ['#f2c35a','#f2c35a','#e3c47c','#b8c6e3','#8fa3cc','#6b7fa8'];
-const BANDCOLOR = ['#f2c35a','#f2c35a','#ecd08f','#c9d6f0','#a9badc','#8fa1c6'];
+const DOTS = ['#f2c35a','#f2c35a','#e3c47c','#c9b4ec','#a68fd2','#7e68aa'];
+const BANDCOLOR = ['#f2c35a','#f2c35a','#ecd08f','#dccdf7','#c3b0ea','#a994d6'];
 
 let startAt = 0, DATA = null, current = null, paused = false, speed = 0.7, userHold = false, rafId = null, acc = 0;
 const grid = document.getElementById('grid');
