@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:36:55.043Z",
+  "updated": "2026-12-11T02:01:33.727Z",
   "checked": "December 10, 2026",
   "bands": [
     "This Month",
@@ -263,242 +263,242 @@
         {
           "band": "This Month",
           "when": "December 22, 2026",
-          "title": "FDA decision on lorundrostat, a new pill for hard-to-control high blood pressure",
+          "title": "FDA decision on lorundrostat, an add-on medicine for high blood pressure",
           "sure": "Confirmed",
-          "summary": "The FDA has set **December 22, 2026** as its target date to decide on lorundrostat. It is a once-a-day pill for adults whose blood pressure stays high even on other medicines. It would be taken together with those other drugs.\n\nThe maker, Mineralys, says it has finished six late-stage trials. In one large trial, 46% of people with **uncontrolled or resistant** high blood pressure who took the 50 mg dose reached the guideline target of under 130 at week 12. The company says its launch plans are on track. A target date is not a guarantee, because the FDA can approve, reject or extend its review.",
-          "why": "Millions of Americans have blood pressure that stays high despite treatment. A new type of pill could give them and their doctors another **option** if it is approved. Better blood pressure control lowers the long-term risk of heart attack and stroke.",
+          "summary": "The FDA is due to decide on lorundrostat as an add-on therapy for high blood pressure (hypertension) on December 22, 2026. The drug would be taken together with other blood pressure medicines, not as a replacement for them.\n\nThe typical FDA review period is 10 months after the agency accepts a drug application. The December 22 date is the agency's target. The FDA can still approve the drug, turn it down, or take longer.",
+          "why": "High blood pressure affects a large share of American adults, and some people still miss their targets on current pills. If approved, doctors would have one more **add-on option** for those patients. A decision this month will show whether a new **blood pressure** treatment is coming in 2027.",
           "terms": [
             {
-              "term": "Resistant hypertension",
-              "meaning": "High blood pressure that stays above goal even when a person takes several different blood pressure medicines."
+              "term": "PDUFA date",
+              "meaning": "The target date the FDA sets for finishing its review of a new drug application."
             },
             {
-              "term": "PDUFA target date",
-              "meaning": "The date by which the FDA aims to make a decision on a drug application. It can sometimes be extended."
+              "term": "Add-on therapy",
+              "meaning": "A medicine taken in addition to a patient's current treatment, to get extra benefit."
             }
           ],
-          "source": "Mineralys Therapeutics (SEC filing)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001933414/000193341426000142/mlys2026q38kex991.htm"
+          "source": "The Cardiology Advisor",
+          "url": "https://www.thecardiologyadvisor.com/news/fda-pdufa-decisions-december-2026/"
         },
         {
           "band": "This Month",
           "when": "December 23, 2026",
-          "title": "FDA decision on anito-cel, a cell therapy for multiple myeloma",
+          "title": "FDA decision on anito-cel, a CAR-T cell therapy for multiple myeloma",
           "sure": "Confirmed",
-          "summary": "The FDA is due to decide on Gilead's anito-cel (anitocabtagene autoleucel) for **multiple myeloma** on December 23, 2026. Multiple myeloma is a cancer of the bone marrow's plasma cells. Anito-cel is a CAR-T therapy, which is a personalized treatment made from a patient's own immune cells.\n\nFDA calendars list the date as December 23. CAR-T treatments are made individually for each patient. They are usually given to people whose cancer has come back or stopped responding to other medicines. As with all target dates, the FDA could approve, ask for more information, or extend the review.",
-          "why": "An approval would give people with a hard-to-treat blood cancer another **one-time** treatment option. It would also show that this kind of **cell therapy** is still moving into regular care.",
+          "summary": "Gilead and Arcellx have an FDA action date of December 23, 2026 for anitocabtagene autoleucel (anito-cel). It is for relapsed or refractory multiple myeloma after three or more lines of therapy. The application is based on the iMMagine-1 trial.\n\nAnito-cel is a **CAR-T** treatment. Doctors take a patient's own immune cells, re-engineer them to find cancer cells, and give them back. The FDA does not publish these dates. Each one comes from the company's own announcement.",
+          "why": "Multiple myeloma is a blood cancer that often comes back after treatment. People who have already tried several therapies have few options left. An approval would add another **cell therapy** choice for them and show how quickly personalized **cancer treatments** are growing.",
           "terms": [
             {
-              "term": "CAR-T therapy",
-              "meaning": "A treatment in which a patient's own immune cells are collected, changed in a lab to attack cancer, and then given back."
+              "term": "CAR-T cell therapy",
+              "meaning": "A treatment that modifies a patient's own immune cells in a lab so they can find and attack cancer, then returns them to the body."
             },
             {
               "term": "Multiple myeloma",
-              "meaning": "A cancer that starts in plasma cells, a type of white blood cell found in bone marrow."
+              "meaning": "A cancer of plasma cells, a type of white blood cell found in bone marrow."
             }
           ],
-          "source": "BiopharmaWatch",
-          "url": "https://biopharmawatch.substack.com/p/fda-calendar-q4-2026-key-pdufa-dates"
+          "source": "2 Minute Medicine",
+          "url": "https://www.2minutemedicine.com/fda-approvals/upcoming-decisions/"
         },
         {
           "band": "Next 3 Months",
           "when": "January 1, 2027",
-          "title": "Medicare's second round of negotiated drug prices begins, including Ozempic and Wegovy",
+          "title": "Medicare's second round of negotiated drug prices begins",
           "sure": "Confirmed",
-          "summary": "On **January 1, 2027**, Medicare's negotiated prices for 15 more prescription drugs take effect. The list includes Ozempic, Rybelsus and Wegovy. The negotiated price for these three semaglutide drugs is $274 for a 30-day supply, down from a 2024 list price of $959, according to CMS.\n\nThe program was created by the Inflation Reduction Act of 2022. It lets Medicare bargain directly with drug makers over high-cost brand-name drugs. The first 10 negotiated prices began on January 1, 2026. How much any one person saves still depends on their plan.",
-          "why": "People with Medicare drug coverage may see lower **costs** at the pharmacy counter for these 15 medicines. The negotiated price applies automatically, but your own copay depends on your **plan**. It is worth checking your plan's 2027 drug list.",
+          "summary": "Medicare selected 15 drugs covered under Part D for the second round of price negotiations and negotiated with the drug companies. These negotiated prices become effective on January 1, 2027.\n\nUnder this program, Medicare directly negotiates the prices of certain high-spending, single-source drugs that have no generic or biosimilar competition. CMS estimates people with Medicare drug coverage would save about $685 million in out-of-pocket costs under the standard benefit design.",
+          "why": "If you or a family member take one of the 15 drugs under Medicare Part D, your **out-of-pocket costs** could drop starting in January. You do not need to sign up for anything. The new **negotiated prices** are meant to be passed through at the pharmacy.",
           "terms": [
             {
               "term": "Maximum fair price",
-              "meaning": "The top price Medicare plans and pharmacies will pay for a drug after the government negotiation."
+              "meaning": "The official name for the negotiated price Medicare and the drug company agree on."
             },
             {
               "term": "Part D",
-              "meaning": "The part of Medicare that helps pay for prescription drugs you pick up at a pharmacy."
+              "meaning": "The part of Medicare that helps pay for prescription drugs."
             }
           ],
-          "source": "MedicareGuide.com",
-          "url": "https://medicareguide.com/medicare-drug-price-cuts-2027"
+          "source": "Centers for Medicare & Medicaid Services (CMS)",
+          "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf"
         },
         {
           "band": "Next 3 Months",
-          "when": "March 10, 2027",
-          "title": "FDA decision on lonvo-z, a possible one-time CRISPR treatment for hereditary angioedema",
+          "when": "January 29, 2027",
+          "title": "FDA decision on ulixacaltamide for essential tremor",
           "sure": "Confirmed",
-          "summary": "The FDA has set **March 10, 2027** as its target date to decide on Intellia's lonvo-z. It is a gene-editing treatment for hereditary angioedema, a rare genetic condition that causes sudden swelling attacks. The application covers people aged 16 and older with type 1 or type 2 of the condition.\n\nThe FDA granted the application priority review. Intellia says the agency is not currently planning an advisory committee meeting. If approved, the company says it could become the first one-time treatment for the condition.",
-          "why": "People with this condition now rely on ongoing medicines to prevent or treat attacks. A single treatment that edits genes could change that routine. An approval would also be a major step for **CRISPR** medicines moving into everyday **care**.",
+          "summary": "Praxis Precision Medicines reported a PDUFA date of January 29, 2027 for ulixacaltamide HCl. It is being developed for essential tremor. The company also said the FDA's mid-cycle review found no major safety or efficacy concerns so far.\n\nThe FDA did not plan to ask for an advisory committee meeting. That means no outside expert panel was expected to weigh in before the decision. Essential tremor is a nerve condition that causes shaking, most often in the hands.",
+          "why": "Essential tremor can make everyday tasks like writing, eating or holding a cup hard. If approved, this would be a new **treatment option** for a condition that has had few new drugs for years. The decision also shows how closely the **FDA review** process tracks company timelines.",
           "terms": [
             {
-              "term": "CRISPR",
-              "meaning": "A gene-editing tool that can make precise changes to DNA inside the body's cells."
+              "term": "Essential tremor",
+              "meaning": "A common nervous system condition that causes rhythmic shaking, usually in the hands."
             },
+            {
+              "term": "Advisory committee",
+              "meaning": "A panel of outside experts the FDA sometimes asks for advice on a drug."
+            }
+          ],
+          "source": "Praxis Precision Medicines (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001689548/000168954826000082/praxisq22026pr.htm"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "Second quarter 2027 (April–June)",
+          "title": "Phase 3 results for evenamide in treatment-resistant schizophrenia",
+          "sure": "Likely",
+          "summary": "Newron Pharmaceuticals expects three clinical data readouts in the first three quarters of 2027 from its Phase 3 ENIGMA-TRS program testing evenamide for treatment-resistant schizophrenia. The 26-week topline results from ENIGMA-TRS 1 are expected in Q2 2027.\n\nThe 12-week results come first, in Q1 2027. The main goal of the trial is a change in PANSS scores, a standard symptom rating scale, at 12 weeks. The company's timing is a plan, not a fixed date.",
+          "why": "Many people with schizophrenia keep having symptoms even after trying standard medicines. Strong results could move a new **add-on treatment** toward FDA review. Weak results would show how hard it is to find better options for **treatment-resistant** illness.",
+          "terms": [
+            {
+              "term": "Treatment-resistant schizophrenia",
+              "meaning": "Schizophrenia in which symptoms continue despite standard antipsychotic medicines."
+            },
+            {
+              "term": "Topline results",
+              "meaning": "The first headline findings from a clinical trial, released before the full analysis is published."
+            }
+          ],
+          "source": "Newron Pharmaceuticals (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419159/0/en/newron-pharmaceuticals-anticipates-three-pivotal-phase-3-data-readouts-in-2027-for-evenamide-in-treatment-resistant-schizophrenia.html"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "May 30, 2027",
+          "title": "FDA decision on darovasertib plus crizotinib for metastatic uveal melanoma",
+          "sure": "Confirmed",
+          "summary": "The FDA accepted IDEAYA Biosciences' application for darovasertib plus crizotinib for metastatic uveal melanoma. It granted priority review, with a May 30, 2027 target action date. The OptimUM-02 data were presented at the 2026 ASCO Annual Meeting.\n\nThe application uses the FDA's Real-Time Oncology Review program, which lets the agency review cancer data as it becomes available instead of waiting for a complete submission. Uveal melanoma is a rare cancer that starts in the eye and can spread to other organs.",
+          "why": "Metastatic uveal melanoma has had very few treatment options. If approved, this combination of two pills would give patients a **targeted therapy** choice. It is also an example of how the FDA's **priority review** can speed up decisions on serious cancers.",
+          "terms": [
             {
               "term": "Priority review",
-              "meaning": "A faster FDA review track, aiming for a decision in about six months, for treatments that may offer a major advance."
-            }
-          ],
-          "source": "Regards of Wall Street (citing Intellia press release)",
-          "url": "https://www.regardsofwallstreet.com/tools/fda-calendar"
-        },
-        {
-          "band": "Next 6 Months",
-          "when": "March 16, 2027",
-          "title": "FDA decision on Anaphylm, an epinephrine film placed under the tongue",
-          "sure": "Confirmed",
-          "summary": "The FDA accepted a resubmitted application for Anaphylm (dibutepinephrine), a needle-free **epinephrine** film. The film dissolves under the tongue, and the new decision date is March 16, 2027. It is meant for emergency treatment of severe allergic reactions (anaphylaxis).\n\nThe resubmission includes a new study of revised packaging and instructions. In that study, the median time to open the pouch fell to 3 seconds, compared with 17 seconds in the earlier study. Fewer people had trouble opening it or placing it correctly. The company is preparing for a possible launch while the review continues.",
-          "why": "Today's emergency epinephrine usually comes as an injector. People who fear needles, and caregivers, may find a **needle-free** option easier to carry and use. It could also help people **act faster** in an emergency.",
-          "terms": [
-            {
-              "term": "Anaphylaxis",
-              "meaning": "A sudden, severe allergic reaction that can be life-threatening and needs emergency treatment."
+              "meaning": "An FDA fast lane that aims to finish a review in about six months instead of ten."
             },
             {
-              "term": "Sublingual",
-              "meaning": "Placed under the tongue so the medicine is absorbed through the lining of the mouth."
+              "term": "Uveal melanoma",
+              "meaning": "A cancer that begins in the pigment cells of the eye."
             }
           ],
-          "source": "Contemporary Pediatrics",
-          "url": "https://www.contemporarypediatrics.com/view/fda-sets-new-pdufa-date-for-anaphylm-for-type-i-allergic-reactions"
-        },
-        {
-          "band": "Next 6 Months",
-          "when": "May 1, 2027",
-          "title": "FDA decision on a gene therapy for Huntington's disease (AMT-130)",
-          "sure": "Confirmed",
-          "summary": "The FDA accepted uniQure's application for AMT-130 (ifezuntirgene inilparvovec) with **priority review**. The target decision date is May 1, 2027. If approved, the company says it would be the first treatment to slow the underlying course of Huntington's disease. The therapy is given once, directly into the brain, during a complex neurosurgical procedure.\n\nThe application asks for **accelerated approval**. It is based on 36-month results from an early-stage study, compared with an outside group of patients. The FDA has said it tentatively plans an advisory committee meeting. A larger confirmatory trial of about 200 patients is planned.",
-          "why": "Huntington's disease is an inherited brain disorder with no treatment that slows it down. A first approved gene therapy would be a milestone for families affected by it. It could also show how the FDA weighs **early evidence** for rare, serious **diseases**.",
-          "terms": [
-            {
-              "term": "Accelerated approval",
-              "meaning": "An FDA pathway that can approve a drug earlier based on promising signs, as long as the company later confirms the benefit in further studies."
-            },
-            {
-              "term": "Gene therapy",
-              "meaning": "A treatment that works by changing how genes behave in the body's cells."
-            }
-          ],
-          "source": "uniQure (GlobeNewswire)",
-          "url": "https://www.globenewswire.com/news-release/2026/11/02/3393020/0/en/uniqure-announces-fda-acceptance-and-priority-review-of-the-biologics-license-application-for-ifezuntirgene-inilparvovec-for-the-treatment-of-huntington-s-disease.html"
+          "source": "Wisevoter (reporting IDEAYA Biosciences announcement)",
+          "url": "https://wisevoter.com/world/us/2026/11/30/fda-accepts-darovasertib-crizotinib-uveal-melanoma"
         },
         {
           "band": "Next Year",
           "when": "September 17, 2027",
-          "title": "FDA decision on azetukalner, an experimental medicine for focal seizures",
+          "title": "FDA decision on azetukalner for focal seizures",
           "sure": "Confirmed",
-          "summary": "The FDA accepted Xenon Pharmaceuticals' application for azetukalner to treat **focal seizures**. It set a target decision date of September 17, 2027. The application is on a standard review, which usually takes about ten months after the FDA's filing check.\n\nFocal seizures start in one area of the brain and are among the most common types of epilepsy seizure. Many people keep having seizures even after trying several medicines. The FDA could approve the drug, ask for more data, or extend the review.",
-          "why": "People who still have seizures despite treatment are always looking for new **options**. An approval could give them and their neurologists another medicine to try. Fewer seizures can mean greater **independence** and safety in daily life.",
+          "summary": "Xenon announced that the FDA accepted its application for azetukalner as a treatment for focal seizures. The FDA set a target action date of September 17, 2027.\n\nThe application is based on two placebo-controlled trials, a Phase 2b study and a Phase 3 study. Across both, all doses showed a statistically significant drop in monthly seizure frequency compared with placebo. Focal seizures begin in one area of the brain.",
+          "why": "Epilepsy medicines do not work well for everyone, and many people still have **seizures** despite treatment. A new approved option would give patients and doctors another choice to try. It would also add to the **epilepsy treatments** available to adults.",
           "terms": [
             {
               "term": "Focal seizure",
-              "meaning": "A seizure that begins in one part of the brain rather than both sides at once."
+              "meaning": "A seizure that starts in one part of the brain."
             },
             {
-              "term": "Standard review",
-              "meaning": "The FDA's usual review path, with a decision goal about ten months after the filing check."
+              "term": "Placebo-controlled trial",
+              "meaning": "A study that compares a real treatment with a dummy treatment to see whether the drug truly works."
             }
           ],
-          "source": "Merlin Trader (biotech catalyst calendar)",
-          "url": "https://www.merlintrader.com/free-catalyst-calendar/"
+          "source": "Xenon Pharmaceuticals (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3413416/33485/en/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures.html"
         },
         {
           "band": "Next Year",
-          "when": "September 29, 2027",
-          "title": "FDA decision on Viaskin Peanut, a skin patch for children's peanut allergy",
-          "sure": "Confirmed",
-          "summary": "The FDA accepted DBV Technologies' application for the Viaskin **Peanut patch** for children aged 4 to 7. It set a target decision date of September 29, 2027. The agency chose a standard review rather than the faster priority review the company had requested.\n\nThe patch is designed to help the body slowly build tolerance to peanut through the skin. The application was submitted on September 29, 2026. That date is 12 months before the decision date, which covers the filing check plus a ten-month review.",
-          "why": "Peanut allergy is a common cause of severe reactions in children, and families must avoid peanut constantly. A patch that could reduce the risk of reactions from **accidental exposure** would be a new kind of option. It could ease daily **worry** for parents.",
+          "when": "Early Q4 2027 (around October 2027)",
+          "title": "Phase 3 results for DURAVYU in diabetic eye swelling",
+          "sure": "Likely",
+          "summary": "EyePoint says its Phase 3 COMO and CAPRI trials of DURAVYU are fully enrolled with over 550 patients. Topline data are expected early in the fourth quarter of 2027. The trials look at diabetic macular edema (DME), a swelling in the retina caused by diabetes.\n\nDME is often treated with repeated eye injections. This program tests a different approach, a longer-lasting treatment that could mean fewer injections. The date is the company's own estimate, so it could change.",
+          "why": "People with diabetes can lose vision when the retina swells, and treatment often means frequent trips for **eye injections**. If these trials succeed, a longer-lasting option could someday reduce that burden. The results will also show whether a new kind of **retinal treatment** works as well as current ones.",
           "terms": [
             {
-              "term": "Immunotherapy",
-              "meaning": "A treatment that trains the immune system to react less (or differently) to something, such as an allergen."
-            },
-            {
-              "term": "BLA",
-              "meaning": "Biologics License Application, the request a company files to get FDA approval for a biological product."
-            }
-          ],
-          "source": "Biotech Distilled",
-          "url": "https://biotechdistilled.substack.com/p/update-dbv-technologies-dbvt-accepted"
-        },
-        {
-          "band": "2 to 3 Years",
-          "when": "2028",
-          "title": "Results due from AHEAD 3-45, a trial of Leqembi to prevent Alzheimer's",
-          "sure": "Expert Forecast",
-          "summary": "The AHEAD 3-45 study is testing whether the antibody drug lecanemab (Leqembi) can help **prevent** Alzheimer's disease in people who have no symptoms yet but have early signs of amyloid in the brain. Science magazine reports the trial is set to produce results in **2028**.\n\nLeqembi is already approved for people with early symptoms of Alzheimer's. A companion study, TRAILBLAZER-3, is testing another drug, donanemab, in people with no symptoms. Together they will show whether treating the disease before symptoms appear delays memory problems.",
-          "why": "If these prevention trials succeed, Alzheimer's care could shift from treating memory loss to **stopping** it before it starts. That would raise the value of **blood tests** that spot early signs. It would also lead to new decisions for healthy older adults and their doctors.",
-          "terms": [
-            {
-              "term": "Amyloid",
-              "meaning": "A sticky protein that builds up in the brain in Alzheimer's disease."
-            },
-            {
-              "term": "Biomarker",
-              "meaning": "A measurable sign in the body, such as a protein in the blood, that points to a disease or its risk."
-            }
-          ],
-          "source": "Science",
-          "url": "https://www.science.org/content/article/alzheimer-s-blood-test-getting-popular-who-really-needs-it"
-        },
-        {
-          "band": "2 to 3 Years",
-          "when": "2029",
-          "title": "NIH's universal flu vaccine platform targets FDA approval",
-          "sure": "Expert Forecast",
-          "summary": "HHS and NIH launched \"Generation Gold Standard,\" a government-owned vaccine platform that uses whole viruses made inactive with a chemical called **BPL**. Their published plan targets FDA approval of a universal flu vaccine in **2029**, with clinical trials scheduled to start in 2026. The nasal flu vaccine BPL-1357, already in advanced trials, is also expected to reach FDA review by 2029.\n\nThe idea is to protect against many flu strains, not just the ones chosen each year. The nasal version is also designed to block the spread of the virus. Some outside experts have noted that scientists have chased a universal flu vaccine for decades without success. The 2029 date is a goal, and it depends on the vaccine proving safe and effective.",
-          "why": "A vaccine that works across many flu strains could mean fewer yearly guesses about which strains to target. It could also give better protection in years when the seasonal shot matches poorly, or when a new **pandemic** flu appears. Success is not guaranteed, so this is one to **watch**.",
-          "terms": [
-            {
-              "term": "Universal flu vaccine",
-              "meaning": "A vaccine meant to protect against many types of flu virus, including new ones, for longer than a single season."
-            },
-            {
-              "term": "Inactivated whole-virus vaccine",
-              "meaning": "A vaccine made from a complete virus that has been treated so it can no longer cause infection."
-            }
-          ],
-          "source": "National Institutes of Health (NIH)",
-          "url": "https://www.nih.gov/news-events/news-releases/hhs-nih-launch-next-generation-universal-vaccine-platform-pandemic-prone-viruses"
-        },
-        {
-          "band": "3 to 5 Years",
-          "when": "Around 2029–2030",
-          "title": "Roche's brain-shuttle Alzheimer's antibody could reach FDA filing",
-          "sure": "Expert Forecast",
-          "summary": "Roche's trontinemab is an Alzheimer's antibody built with a \"**brain shuttle**\" to carry more of the drug across the blood-brain barrier. Two large Phase 3 trials, TRONTIER 1 and 2, began enrolling in late 2025 with about 800 people each. Results are expected around 2028.\n\nOne published overview says that if the trials confirm the earlier findings, a **regulatory submission** could come toward the end of the decade. In an earlier study, about 91% of people on a 3.6 mg/kg dose cleared amyloid plaques on scans within 28 weeks. Larger trials must still show whether this means better results for patients.",
-          "why": "Current Alzheimer's antibodies slow decline modestly and can cause brain swelling. A shuttle that delivers more drug to the brain could mean **stronger** effects or **fewer side effects**. Neither is proven yet, so the answer depends on these trials.",
-          "terms": [
-            {
-              "term": "Blood-brain barrier",
-              "meaning": "A protective filter around the brain that blocks many substances, including most large drugs, from getting in."
+              "term": "Diabetic macular edema (DME)",
+              "meaning": "Swelling in the center of the retina caused by diabetes that can blur or reduce vision."
             },
             {
               "term": "Phase 3 trial",
-              "meaning": "A large late-stage study that tests whether a treatment works and is safe, usually needed before FDA approval."
+              "meaning": "A large late-stage study used to confirm that a treatment works and is safe before approval."
             }
           ],
-          "source": "Los Altos Neurology",
-          "url": "https://losaltosneurology.com/2026/07/06/summer-2026-alzheimers-disease-updates/"
+          "source": "EyePoint (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/12/3401419/0/en/eyepoint-reports-third-quarter-2026-financial-results-and-provides-recent-corporate-developments.html"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "Late 2028",
+          "title": "Results due from the AHEAD 3-45 trial of lecanemab in people without Alzheimer's symptoms",
+          "sure": "Expert Forecast",
+          "summary": "A July 2026 presentation by Alzheimer's researcher Dr. Reisa Sperling, posted by the U.S. Department of Health and Human Services, lists AHEAD 3-45 (lecanemab) as expected to read out in 2028. The trial tests whether treating people before memory problems begin can delay Alzheimer's.\n\nThe same presentation says Alzheimer's can now be accurately detected in the brain more than 10 years before impairment. The trial tests a drug that is already approved for early symptomatic disease in a much earlier, symptom-free stage.",
+          "why": "Today Alzheimer's drugs are given after memory problems appear. If this trial succeeds, doctors might one day use **blood tests and brain scans** to find at-risk people and treat them years earlier. If it fails, it would show where the limits of **early treatment** are.",
+          "terms": [
+            {
+              "term": "Preclinical Alzheimer's",
+              "meaning": "A stage when changes linked to Alzheimer's are in the brain but no memory or thinking problems have appeared yet."
+            },
+            {
+              "term": "Amyloid",
+              "meaning": "A sticky protein that builds up in the brains of people with Alzheimer's disease."
+            }
+          ],
+          "source": "U.S. HHS Office of the Assistant Secretary for Planning and Evaluation (ASPE)",
+          "url": "https://aspe.hhs.gov/sites/default/files/documents/8aadec45d3beb06fca7c380003ff999c/Can%20We%20Detect%20and%20Treat%20Alzheimer%E2%80%99s%20Disease%20a%20Decade%20Before%20Dementia%20(And%20Why%20We%20Must).pdf"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "By 2029",
+          "title": "First RNA-based cancer vaccines may reach the market",
+          "sure": "Expert Forecast",
+          "summary": "A 2025 scientific review in the journal Cancers says more than 60 RNA cancer vaccine treatments are in development, with the first commercial approvals expected by 2029.\n\nThese vaccines are not used to prevent infection. They are designed to train a patient's immune system to recognize and attack tumors. The review notes that manufacturing advances are helping speed up the production of personalized versions. Forecasts like this depend on trial results and regulators' decisions.",
+          "why": "If these vaccines are approved, cancer care could include **personalized shots** given after surgery to lower the chance of the cancer returning. That could change what treatment looks like for many patients. It would be a real step for **cancer immunotherapy**.",
+          "terms": [
+            {
+              "term": "RNA cancer vaccine",
+              "meaning": "A treatment that uses genetic instructions (RNA) to teach the immune system to recognize cancer cells."
+            },
+            {
+              "term": "Personalized vaccine",
+              "meaning": "A vaccine made for one patient based on the genetic makeup of that person's tumor."
+            }
+          ],
+          "source": "Cancers (via PubMed Central, National Library of Medicine)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12153701/"
         },
         {
           "band": "3 to 5 Years",
-          "when": "2030–2032",
-          "title": "Final results due from the NHS-Galleri multi-cancer blood test trial",
+          "when": "End of 2029",
+          "title": "Global polio eradication targets and certification",
           "sure": "Expert Forecast",
-          "summary": "NHS-Galleri is described as the largest cancer screening trial ever run. It randomized about 140,000 people aged 50 to 77 to either the Galleri **blood test** or standard care. Early results on cancer stage began reporting in 2025. Final data on whether the test reduces **cancer deaths** are expected between 2030 and 2032.\n\nThe Galleri test looks for signals from many cancers in a single blood sample. These multi-cancer early detection tests are not yet a standard screening tool. This trial is meant to show whether finding cancers earlier actually saves lives. The trial is run in the UK, but its results will matter around the world.",
-          "why": "If the trial shows fewer deaths, a simple blood draw could one day be added to routine check-ups. That could catch cancers that have no regular **screening** today. If it does not, doctors will have a clearer reason to be **cautious** about these tests.",
+          "summary": "The Global Polio Eradication Initiative's strategy, now extended through 2029, aims to interrupt remaining wild poliovirus transmission, eliminate cVDPV2, and achieve global certification. Certification of wild poliovirus type 1 eradication is targeted for end-2027, and elimination of circulating vaccine-derived poliovirus type 2 for end-2029.\n\nThe original timeline was pushed back after the program missed earlier goals. The plan covers vaccination campaigns and monitoring, with global certification of eradication by the end of 2029. These are targets, and past polio deadlines have slipped.",
+          "why": "Polio can cause lifelong paralysis, and wiping it out would only be the second time a human disease has been eradicated globally, after smallpox. Success would let countries eventually **stop polio vaccination campaigns** and spend the money elsewhere. Until then, **keeping children vaccinated** remains the main protection.",
           "terms": [
             {
-              "term": "Multi-cancer early detection test",
-              "meaning": "A blood test designed to look for signs of many different cancers at once, before symptoms appear."
+              "term": "Wild poliovirus",
+              "meaning": "The naturally occurring form of the virus that causes polio."
             },
             {
-              "term": "Randomized trial",
-              "meaning": "A study in which people are assigned by chance to different groups so the groups can be compared fairly."
+              "term": "Vaccine-derived poliovirus (cVDPV2)",
+              "meaning": "A rare form of the virus that can emerge from the weakened live virus in oral polio vaccine and spread where vaccination rates are low."
             }
           ],
-          "source": "LightHope (Future of Cancer Care in 2030)",
-          "url": "https://ccc.lighthope.ai/insights/future-cancer-care-2030-ai-precision-medicine-prevention/"
+          "source": "Global Polio Eradication Initiative",
+          "url": "https://polioeradication.org/wp-content/uploads/2026/08/Global-OPV-Stockpile-Strategy-2026-2029-20260827.pdf"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "Around 2031",
+          "title": "ARPA-H's THRIVE program aims for personalized gene-editing cures for rare childhood diseases",
+          "sure": "Expert Forecast",
+          "summary": "ARPA-H announced the teams for its THRIVE program, a push to bring new treatments to patients faster and cure rare genetic diseases in children. The agency's commitment is up to $160 million over five years.\n\nIn the first year, teams must show gene-editing platforms that can produce multiple drug products with common safety profiles. The idea is to build a repeatable path so each new rare-disease therapy does not have to start from scratch. The program was announced in 2026, so its five-year span runs to about 2031.",
+          "why": "Many rare genetic diseases have no treatment because each affects too few people to justify a custom drug. If THRIVE works, it could create a template for faster **gene-editing treatments** for children with rare conditions. That could affect families facing **rare diseases** and change how such medicines are developed and approved.",
+          "terms": [
+            {
+              "term": "Gene editing",
+              "meaning": "Technology that changes a specific piece of a person's DNA to fix or switch off a faulty gene."
+            },
+            {
+              "term": "Platform technology",
+              "meaning": "A reusable method that can be adapted to make many different treatments."
+            }
+          ],
+          "source": "ARPA-H (U.S. Department of Health and Human Services)",
+          "url": "https://arpa-h.gov/news-and-events/arpa-h-awards-advance-personalized-curative-medicines-rare-genetic-diseases"
         }
       ]
     },
@@ -508,243 +508,243 @@
       "items": [
         {
           "band": "This Month",
-          "when": "December 2026",
-          "title": "BMW starts building next-generation EV batteries in South Carolina",
-          "sure": "Confirmed",
-          "summary": "BMW's Woodruff plant in South Carolina is due to begin series production of Gen6 high-voltage batteries for the fully electric iX5 in December 2026. BMW cited digital twins, VR and robotics aimed at zero-defect assembly and lower CO2e.\n\nThe battery pack is the costliest part of an electric car. Building **batteries** in the same country as the cars means fewer long shipments and less exposure to trade disruptions. This is an announced company plan, so the exact start day could still shift slightly within the month.",
-          "why": "Making EV batteries closer to home can help keep **EV prices** steadier and supports factory jobs in the US. Newer battery designs also tend to bring **faster charging** and longer range to the cars you can actually buy.",
+          "when": "Late December 2026",
+          "title": "Amazon Leo satellite internet is due to open initial service",
+          "sure": "Likely",
+          "summary": "Amazon says its **satellite internet** service, Amazon Leo, will start initial service before the end of 2026. It plans to begin in the US, UK, France, Germany and Canada. Coverage starts in the mid-northern and mid-southern latitudes and then spreads toward the equator as more satellites go up.\n\nAmazon rebranded the project, once called Project Kuiper, as Amazon Leo in 2025. Selected businesses have been testing it in a preview since November 2025, and a free waitlist is open for everyone else. Amazon first aimed for mid-2026, then said \"later this year\", so the start date has already slipped once.",
+          "why": "If it launches, Amazon Leo would give people in rural and remote areas another **broadband** choice besides Starlink. More competition could mean lower prices and better service where cable and fiber don't reach. Early service will be limited, so most households should expect a gradual rollout.",
           "terms": [
             {
-              "term": "High-voltage battery",
-              "meaning": "The large main battery pack that powers an electric car's motors, as opposed to the small 12-volt battery that runs lights and accessories."
+              "term": "Low-Earth-orbit (LEO) satellites",
+              "meaning": "Satellites that circle a few hundred miles above the ground, close enough to give fast, low-delay internet."
             },
             {
-              "term": "Digital twin",
-              "meaning": "A virtual copy of a factory or machine on a computer, used to test and improve a process before doing it for real."
+              "term": "Waitlist",
+              "meaning": "A sign-up list that decides who gets early access when a service opens."
             }
           ],
-          "source": "Battery-Tech Network",
-          "url": "https://battery-tech.net/batterytech-news-updates-2026-31/"
+          "source": "Orbital Radar",
+          "url": "https://orbitalradar.com/satellite-internet/kuiper-availability"
         },
         {
           "band": "This Month",
-          "when": "By end of 2026",
-          "title": "Sodium-ion car batteries head toward wide availability",
+          "when": "December 10, 2026",
+          "title": "Tesla plans two-seat Cybercab rides in Miami",
           "sure": "Likely",
-          "summary": "CATL, the world's largest EV battery maker, confirmed that its new sodium-ion battery will be ready for large-scale use by the end of 2026. The company said it will be used for battery swapping, passenger vehicles, commercial vehicles and energy storage.\n\nSodium is far more common and cheaper than lithium. Sodium cells currently pack less power per unit of weight than lithium ones, though CATL is targeting equivalence with standard lithium-iron-phosphate batteries by 2029. This is a company target rather than a fixed launch date.",
-          "why": "If **sodium-ion** batteries scale up, they could make EVs and home or grid storage **cheaper**, and they would rely less on scarce lithium. They also tend to cope better with cold weather, which could help in colder regions.",
+          "summary": "Tesla teased a December 10 event to start rides in its steering-wheel-free **Cybercab** in Miami. Tesla already runs a ride service in the city using regular Model Y cars. It expanded that service area to cover Miami Beach on December 7.\n\nTesla says the first production Cybercab came off the line at its Texas factory in February 2026, and volume production began in April. The two-seat car has no steering wheel or pedals. Waymo, a rival **robotaxi** company, added more than 230 square miles of service across five Texas and Florida cities on December 8.",
+          "why": "Cars with no driver controls would be a big change in how people get around cities. If they work reliably, they could make rides cheaper and available at any hour. The tech is still new, and rides are limited to certain areas.",
           "terms": [
             {
-              "term": "Sodium-ion battery",
-              "meaning": "A rechargeable battery that uses sodium, a common ingredient in salt, instead of lithium to carry energy."
+              "term": "Robotaxi",
+              "meaning": "A taxi that drives itself and is hailed through a phone app."
             },
             {
-              "term": "Energy density",
-              "meaning": "How much energy a battery stores for its weight. Higher density means longer range for the same weight."
+              "term": "Service area",
+              "meaning": "The mapped part of a city where a ride service is allowed to pick up and drop off riders."
             }
           ],
-          "source": "Electrek",
-          "url": "https://electrek.co/2025/12/29/ev-battery-leader-catl-launching-new-cell-technology-2026/"
+          "source": "Tesla North",
+          "url": "https://teslanorth.com/2026/12/08/waymo-expands-in-five-cities-as-teslas-miami-cybercab-launch-nears/"
         },
         {
           "band": "Next 3 Months",
           "when": "January 6–9, 2027",
-          "title": "CES 2027 opens in Las Vegas with its biggest car-tech show yet",
+          "title": "CES 2027 opens in Las Vegas with its biggest car-tech showcase",
           "sure": "Confirmed",
-          "summary": "CES 2027 runs from Wednesday, January 6 to Saturday, January 9, 2027 in Las Vegas, according to the Consumer Technology Association, which runs the show. LG, Intel, AMD, Hisense, Bosch and Kia hold press events on Tuesday, January 5.\n\nCES is the yearly preview of new TVs, laptops, chips, home gadgets and vehicles. Waymo co-CEO Tekedra Mawakana is among the confirmed keynote speakers. Many products shown there reach shops later in the year.",
-          "why": "CES is where you first see what you might be buying over the next year, from **TVs and laptops** to **smart home** devices and electric cars. It also shows which new ideas are close to real and which are still concepts.",
+          "summary": "CES 2027, the huge **consumer technology** show run by the Consumer Technology Association, takes place January 6–9 in Las Vegas. Media days come first, on January 4 and 5. Waymo co-CEO Tekedra Mawakana, Lenovo's chief executive and Warner Music Group's chief executive are among the confirmed keynote speakers.\n\nOrganizers say vehicle technology will cover more than 350,000 square feet, the largest mobility footprint in CES history. Companies such as LG, AMD, Bosch, Kia and Volkswagen are scheduled to hold press events on January 5. Expect new phones, TVs, chips, robots and **electric vehicle** concepts to debut here.",
+          "why": "CES is where many gadgets and cars you will see in stores over the next year are first shown. It gives an early look at what products and prices may be coming. Not everything shown reaches shelves, so treat concept devices as previews.",
           "terms": [
             {
               "term": "Keynote",
               "meaning": "A headline speech by a company leader, usually used to reveal big plans or products."
             },
             {
-              "term": "Trade show",
-              "meaning": "A large event where companies show products to the press, partners and buyers, rather than selling directly to the public."
+              "term": "Mobility",
+              "meaning": "A catch-all word for cars, bikes, scooters, self-driving vehicles and other ways of getting around."
             }
           ],
-          "source": "The Shortcut",
+          "source": "The Short Cut",
           "url": "https://www.theshortcut.com/p/ces"
         },
         {
           "band": "Next 3 Months",
           "when": "February 18, 2027",
-          "title": "EU rules on user-replaceable batteries in devices begin",
+          "title": "EU makes digital battery passports mandatory",
           "sure": "Confirmed",
-          "summary": "Article 11 of the EU Battery Regulation requires that portable batteries built into products can be readily removed and replaced by the end user. It applies to devices placed on the EU market from 18 February 2027.\n\nThere is a wrinkle for phones. Smartphones and tablets have had their own requirements under the Ecodesign Regulation since 20 June 2025, and the European Commission's guidelines say those ecodesign rules prevail over Article 11 for these devices. The rule covers products sold in Europe, but big makers often design one product for many countries.",
-          "why": "Easier battery swaps could mean **longer-lived** gadgets, **cheaper repairs** and less electronic waste. Even if you do not live in Europe, the rule may shape how headphones, power tools and other devices are built.",
+          "summary": "From February 18, 2027, electric-vehicle batteries, batteries for light transport such as e-bikes and e-scooters, and industrial batteries above 2 kWh sold in the EU must have a **battery passport**. That is a digital record people can open by scanning a QR code on the battery. The European Commission lists the date as the point when the passport becomes mandatory.\n\nThe passport holds details such as who made the battery, its type, its technical characteristics, and information on durability, repair, reuse and recycling. The first version needs only basic identification and key specs. Further rules are expected to widen what the passport must show.",
+          "why": "Better records could make it easier to repair, resell and **recycle** big batteries instead of throwing them away. Global battery makers may use one system for all markets, so the change could reach well beyond Europe. Buyers may eventually be able to check a battery's history before they buy.",
           "terms": [
             {
-              "term": "Portable battery",
-              "meaning": "A sealed battery under 5 kg that is not meant for a car or industry, such as the ones in phones, power tools and cordless vacuums."
+              "term": "Battery passport",
+              "meaning": "A digital file, opened with a QR code, that tracks a battery's makeup, performance and recycling information."
             },
             {
-              "term": "Ecodesign",
-              "meaning": "Rules that make products last longer, use less energy and be easier to repair."
+              "term": "kWh (kilowatt-hour)",
+              "meaning": "A measure of how much energy a battery can store. A typical home battery holds around 10 kWh."
             }
           ],
-          "source": "phone-battery.eu",
-          "url": "https://www.phone-battery.eu/en/guide/eu-battery-regulation-replaceable-phone-battery-2027"
+          "source": "European Commission",
+          "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en"
         },
         {
           "band": "Next 6 Months",
           "when": "June 1–4, 2027",
-          "title": "Computex Taipei 2027 spotlights robots, chips and smart vehicles",
+          "title": "Computex 2027 in Taipei puts robots, chips and smart vehicles on show",
           "sure": "Confirmed",
-          "summary": "COMPUTEX Taipei returns June 1–4, 2027, after a record-breaking 2026 edition. The 2027 show plans Physical AI exhibits ranging from industrial robots and autonomous mobile robots to smart vehicles and next-gen mobility tech.\n\nComputex is one of the world's biggest computer-hardware shows, and Taiwan makes a large share of the world's chips and PC parts. Chip and PC companies often use it to announce products for the second half of the year.",
-          "why": "Computex gives an early look at the **laptops, chips and gadgets** you will see in shops later in 2027. It also shows how quickly **factory and delivery robots** are moving from demos into real use.",
+          "summary": "Computex Taipei, one of the world's biggest computer and electronics shows, returns June 1–4, 2027. Organizers say it follows a record 2026 edition that drew more than 110,000 buyers. For the first time, the whole of the TWTC Hall 1 exhibition hall will be open.\n\nThe show is built around three themes: computing, **robotics** and mobility, and next-generation tech. Exhibits range from industrial robots and autonomous mobile robots to smart vehicles and new PC platforms. Chip and PC makers often use Computex to announce products for the second half of the year.",
+          "why": "Computex shows what laptops, desktop PCs, graphics cards and gadgets are coming in the following months. It also shows how fast factory and warehouse **robots** are moving toward everyday use. What is announced there often shapes prices and choices in stores by the holidays.",
           "terms": [
             {
-              "term": "Physical AI",
-              "meaning": "A term for machines such as robots and vehicles that sense and act in the real world, rather than only working on a screen."
+              "term": "Autonomous mobile robot (AMR)",
+              "meaning": "A wheeled robot that finds its own way around a factory or warehouse, carrying goods without a human driver."
             },
             {
-              "term": "Autonomous mobile robot",
-              "meaning": "A wheeled robot that finds its own way around a warehouse or factory without tracks or a human driver."
+              "term": "Trade show",
+              "meaning": "An industry event where companies show products to buyers, press and partners, rather than to the general public."
             }
           ],
-          "source": "COMPUTEX Taipei",
+          "source": "COMPUTEX Taipei (TAITRA)",
           "url": "https://www.computextaipei.com.tw/en/news/035C3CADA83D9EAA/info.html"
         },
         {
           "band": "Next 6 Months",
-          "when": "Around mid-2027",
-          "title": "Tesla plans to wind down Cybertruck production in Texas",
+          "when": "First half of 2027",
+          "title": "Tesla expected to start building Cybercab factory space at Giga Berlin",
           "sure": "Likely",
-          "summary": "In November 2026, Tesla announced it would wind down Cybertruck production at its Austin, Texas, factory starting around mid-2027. CNN noted it was not clear whether production would move elsewhere or end entirely.\n\nElon Musk said the move would free the line for a major ramp of the Cybercab robotaxi. The timing is Tesla's own plan and could change as the factory is retooled.",
-          "why": "This is a clear sign of carmakers shifting from **pickup trucks** toward **driverless ride-hailing** vehicles. It could affect which vehicles are built in the US and how soon robotaxis appear in more cities.",
+          "summary": "Tesla has reportedly confirmed that it will build the **Cybercab** at its Giga Berlin factory in Germany, with production due to begin in 2029. The plan involves a new production building of roughly 500,000 square meters. Construction is listed to start in the first half of 2027.\n\nThe report says Tesla plans about €3 billion of investment and capacity for around one million units a year. Whether German regulators approve on time is a key question, so the start date could move. The report comes from a Tesla-focused news blog relaying an announcement.",
+          "why": "This would be Tesla's first Cybercab plant outside the US, which suggests plans to sell **self-driving** taxis in Europe. A large new factory could also shape car-making jobs and supply chains. Plans like this often slip, so the timeline is not certain.",
           "terms": [
             {
-              "term": "Robotaxi",
-              "meaning": "A taxi that drives itself with no human driver, hailed through an app."
+              "term": "Gigafactory",
+              "meaning": "Tesla's name for its very large factories that make cars, batteries or both."
             },
             {
-              "term": "Wind down",
-              "meaning": "To gradually reduce and then stop making a product."
+              "term": "Production start",
+              "meaning": "The point when a factory begins building finished products for sale or use, not just prototypes."
             }
           ],
-          "source": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tesla_Cybertruck"
-        },
-        {
-          "band": "Next Year",
-          "when": "Second half of 2027",
-          "title": "Samsung SDI aims to start mass production of solid-state batteries",
-          "sure": "Likely",
-          "summary": "Battery-News reported on August 3, 2026 that Samsung SDI plans mass production of solid-state batteries in the second half of 2027 at its Ulsan plant in South Korea. No all-solid-state battery is in a car you can buy today.\n\nSolid-state batteries swap the liquid inside a normal battery for a solid material, which promises more range and better safety. Several companies target first limited production between 2026 and 2028, with mass-market adoption coming later. Dates like this often slip.",
-          "why": "If it works, **solid-state** cells could give EVs much longer range and quicker charging, and could make batteries less prone to fire. Early versions will likely be **expensive** and appear first in a few premium cars.",
-          "terms": [
-            {
-              "term": "Solid-state battery",
-              "meaning": "A battery that uses a solid material instead of a liquid to move electric charge between its two ends."
-            },
-            {
-              "term": "Mass production",
-              "meaning": "Making a product in large, steady volumes, not just in small test batches."
-            }
-          ],
-          "source": "The Word 360",
-          "url": "https://theword360.com/2026/10/05/solid-state-ev-batteries-launch-timeline-range-2026/"
+          "source": "Basenor",
+          "url": "https://www.basenor.com/blogs/news/tesla-confirms-cybercab-production-at-giga-berlin-in-2029"
         },
         {
           "band": "Next Year",
           "when": "2027",
-          "title": "SPARC fusion machine aims for first plasma and a net-energy test",
+          "title": "Commonwealth Fusion's SPARC machine aims for first plasma",
           "sure": "Likely",
-          "summary": "Commonwealth Fusion Systems put its SPARC machine at about 80% complete in July 2026, with first plasma targeted for 2027. Its first goal is Q>1, meaning the fusion reaction produces more power than the heating power used to sustain the plasma.\n\nThat would not mean SPARC feeds electricity to the grid, but it would be an important foundation for commercial fusion. The first-plasma target has already slipped from 2025 to 2026 to 2027. Some reports say it could land late in 2027.",
-          "why": "Fusion is the same process that powers the Sun, and it could one day give **clean, steady power** without long-lived waste. A successful test would show that a **compact fusion** design is realistic, though power plants would still be years away.",
+          "summary": "Commonwealth Fusion Systems, a US company working with MIT, is building a demonstration **fusion** machine called SPARC. The company says it is aiming for first plasma in 2027. It then wants to reach \"Q greater than one\", meaning more fusion energy out than heating energy put in, as fast as possible.\n\nThe company's chief science officer said the build was about 75% complete earlier in 2026, and a later industry tracker put it near 80% by mid-2026. The target has slipped before, from 2025 to 2026 to 2027, and fusion projects often face delays. SPARC uses powerful superconducting magnets to hold superhot gas in place.",
+          "why": "If SPARC reaches net energy, it would be a major proof point that fusion could one day supply **clean power**. That would not change your electric bill soon, since power plants would come later. It could, however, shift where investment and research in energy go.",
           "terms": [
             {
-              "term": "Plasma",
-              "meaning": "A super-hot gas in which atoms are split into charged particles. Fusion fuel must become plasma to react."
+              "term": "First plasma",
+              "meaning": "The first time a fusion machine heats gas into a glowing, electrically charged state called plasma."
             },
             {
-              "term": "Q>1 (net energy gain)",
-              "meaning": "A result where the fusion reaction releases more energy than the heating energy put into the plasma."
+              "term": "Q greater than one",
+              "meaning": "A milestone where a fusion reaction gives off more energy than was used to heat the fuel."
             }
           ],
-          "source": "Nuclear News Network",
-          "url": "https://www.nuclearnewsnetwork.com/industry-trackers/fusion-energy-companies/cfs-sparc"
+          "source": "Tech Journal",
+          "url": "https://www.techjournal.uk/p/commonwealth-fusion-systems-targets"
+        },
+        {
+          "band": "Next Year",
+          "when": "Second half of 2027",
+          "title": "Samsung SDI plans to start mass production of solid-state batteries",
+          "sure": "Likely",
+          "summary": "Samsung SDI plans to begin mass production of **solid-state batteries** in the second half of 2027 at its Ulsan plant in South Korea, according to a Battery-News report from August 2026. Solid-state batteries replace the liquid inside today's lithium-ion cells with a solid material. No mainstream production electric car uses one yet.\n\nOther firms are working to similar timelines. Toyota is aiming for limited production in 2027 or 2028, and Chinese makers BYD and CATL are pointing to 2027 for early production. These are company targets, and earlier solid-state dates have slipped many times.",
+          "why": "Solid-state cells promise longer range and faster charging in **electric cars**, phones and other devices. First units will likely be low-volume and costly, so cheaper models may not see them for years. Watch for whether companies hit their dates.",
+          "terms": [
+            {
+              "term": "Solid-state battery",
+              "meaning": "A battery that uses a solid instead of a liquid to carry charge between its two ends, which can allow more energy in less space."
+            },
+            {
+              "term": "Mass production",
+              "meaning": "Making a product in large, steady volumes for sale, rather than small test batches."
+            }
+          ],
+          "source": "The Word 360 (citing Battery-News)",
+          "url": "https://theword360.com/2026/10/05/solid-state-ev-batteries-launch-timeline-range-2026/"
         },
         {
           "band": "2 to 3 Years",
-          "when": "2028",
-          "title": "Helion aims to switch on the first commercial fusion plant for Microsoft",
+          "when": "By end of 2028",
+          "title": "Toyota targets its first all-solid-state battery car",
           "sure": "Expert Forecast",
-          "summary": "Helion Energy began initial construction on Orion, which it says will be the world's first commercial fusion power plant, scheduled to provide electricity to Microsoft in 2028. Under a 2023 power purchase agreement, Helion must bring a fusion plant online by 2028 and reach at least 50 MW within a one-year ramp, with financial penalties if it falls short.\n\nThe plant is in Washington state. Helion has raised over $1.5 billion, but it has not published net-electricity data. Some secondary guides say full 50 MW output would not arrive until 2029-30, while Helion maintains 2028 for initial operations.",
-          "why": "If Helion hits the date, it would be the first time a **fusion plant** sells electricity to a customer. Even a small start would be a big proof point for **clean power** that could someday help run data centers and cities.",
+          "summary": "On November 11, 2026, Toyota restated its goal of introducing **all-solid-state batteries** in a future model by the end of 2028. Earlier Toyota targets described a first generation with more than 1,000 km (about 620 miles) of range and a 10-minute fast charge. Those numbers are goals, not results.\n\nThe supply chain is still being built. Partner Idemitsu's pilot plant for the solid electrolyte is due to be finished in 2027. Sumitomo Metal Mining's cathode material is due to start mass production in April 2028 at the earliest.",
+          "why": "If Toyota succeeds, buyers could see electric cars that go much farther and charge in about the time of a coffee stop. That would ease two of the biggest worries about **EVs**: range and charging time. Early cars will probably be limited and expensive.",
           "terms": [
             {
-              "term": "Power purchase agreement",
-              "meaning": "A long-term contract in which a customer agrees to buy electricity from a power plant at set terms."
+              "term": "Electrolyte",
+              "meaning": "The material inside a battery that lets electric charge move back and forth. In solid-state batteries it is a solid."
             },
             {
-              "term": "Megawatt (MW)",
-              "meaning": "A unit of power. One megawatt can supply roughly several hundred homes at a time."
+              "term": "Cathode",
+              "meaning": "One of a battery's two electrodes, the part that largely determines how much energy it can hold."
             }
           ],
-          "source": "S&P Global",
-          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/073025-helion-energy-breaks-ground-on-fusion-power-plant-slated-to-be-online-in-2028"
+          "source": "Silicon to Software",
+          "url": "https://www.silicontosoftware.com/toyota-solid-state-battery-supply-chain/"
         },
         {
           "band": "2 to 3 Years",
           "when": "2029",
-          "title": "IBM plans Starling, a large fault-tolerant quantum computer",
+          "title": "IBM aims to deliver Starling, a large error-corrected quantum computer",
           "sure": "Expert Forecast",
-          "summary": "Slated to launch in 2029, IBM Quantum Starling will be able to run quantum circuits with 100 million quantum operations on 200 logical qubits. By 2027, IBM's roadmap plans to link multiple processors into a larger machine with at least 1,000 programmable qubits.\n\nQuantum computers are very error-prone, so the key challenge is error correction. Starling is designed to fix its own mistakes while it computes. The application areas IBM points to, especially chemistry and materials simulation, are where fault-tolerant machines are expected to show value first.",
-          "why": "A working **fault-tolerant** quantum computer could speed up the design of new **batteries, medicines and materials**. It also pushes governments and banks to move to new security methods that quantum machines cannot break.",
+          "summary": "IBM's published roadmap says that by 2029 it will deliver IBM Quantum Starling. It is a **fault-tolerant** quantum computer that can run circuits of 100 million operations on 200 logical qubits. IBM is building it at its Poughkeepsie, New York, facility. In 2028, Starling is planned to demonstrate a key technique called magic state injection across multiple modules.\n\nIBM says it has made progress, including a new decoder that meets Starling's performance needs, announced in November 2026. The roadmap is company intent and may change. Starling is not yet a delivered machine.",
+          "why": "Today's quantum computers make too many errors to be useful for big jobs. A machine that **corrects errors** could help with things like designing new materials and batteries, and with chemistry research. It is a lab and industry tool, not something for home use.",
           "terms": [
             {
               "term": "Logical qubit",
-              "meaning": "A more reliable quantum bit built from many fragile physical qubits that work together to catch and fix errors."
+              "meaning": "A more reliable unit of quantum information built from many physical qubits, with error correction to catch mistakes."
             },
             {
               "term": "Fault-tolerant",
-              "meaning": "Able to keep producing correct results even when parts of the system make errors."
+              "meaning": "Able to keep working correctly even when parts of the system make errors."
             }
           ],
-          "source": "IBM Research",
-          "url": "https://research.ibm.com/blog/path-to-starling"
+          "source": "IBM Quantum",
+          "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc"
         },
         {
           "band": "3 to 5 Years",
           "when": "Around 2030",
-          "title": "First commercial 6G networks are expected",
+          "title": "First commercial 6G networks expected",
           "sure": "Expert Forecast",
-          "summary": "A published fact sheet lists the 3GPP Release 21 Stage 1 freeze for March 2027, a decision on 6G spectrum at WRC-27 in October to November 2027, a final freeze in March 2029, and first commercial deployments around 2030. 6G is not a finished standard yet.\n\nStandards bodies are first agreeing on the rules so that phones, networks and chips from different companies work together. Radio frequencies must also be agreed worldwide. These steps come before any carrier can sell 6G.",
-          "why": "6G is aimed at **faster, more responsive** wireless service and better sensing for things like self-driving cars and factory robots. For most people, the first sign will be new **phones and networks** around the end of the decade, not an overnight change.",
+          "summary": "The standards group 3GPP has agreed that the first **6G** specifications will be ready in early 2029, with a final code freeze in March 2029. Ericsson, a major network equipment maker, says that timeline puts the first commercial 6G systems on track for 2030.\n\nThe path runs through 3GPP's Release 21, which also covers 5G-Advanced. Ericsson expects all the functionality to be in place by around the end of 2028, and the industry group ITU is due to approve the 6G standard around 2030. The 2030 date is an industry forecast and could move.",
+          "why": "6G is meant to bring faster, more reliable wireless connections and better coverage, including where signals are weak today. Phones and networks will need upgrades, so most people would not feel it until after launch. Early years will likely look like early **5G**: limited areas first.",
           "terms": [
             {
               "term": "3GPP",
-              "meaning": "The international group that writes the technical rulebook for mobile networks such as 4G, 5G and 6G."
+              "meaning": "The international group of telecom standards bodies that writes the technical rules for mobile networks."
             },
             {
-              "term": "Spectrum",
-              "meaning": "The radio frequencies that wireless signals travel on. Governments decide which services may use which ones."
+              "term": "Code freeze",
+              "meaning": "The point when a technical standard is locked so manufacturers can build products to it."
             }
           ],
-          "source": "IoT Portal",
-          "url": "https://iotportal.co.uk/emerging-technology/understanding-6g-glossary/"
+          "source": "Ericsson",
+          "url": "https://www.ericsson.com/en/blog/2026/6/6g-standardization-key-milestones-and-ran-decisions"
         },
         {
           "band": "3 to 5 Years",
-          "when": "After 2030",
-          "title": "Solid-state batteries expected to reach large-scale car use",
+          "when": "Early 2030s",
+          "title": "Commonwealth Fusion targets first grid power from its ARC plant",
           "sure": "Expert Forecast",
-          "summary": "The industry consensus timetable is semi-solid-state batteries in vehicles in 2026, small-batch all-solid-state production in 2027, and large-scale commercial adoption after 2030. BYD describes its plan as small-batch production in 2027 and large-scale production in 2030.\n\nThe steps in between are about proving the cells last, can be built consistently and can be made at a competitive cost. Analysts say 2027 is for trial production, with the real mass-market moment around 2030.",
-          "why": "Once solid-state cells are made in volume, they could bring **longer range**, **faster charging** and lower prices to ordinary electric cars, not only luxury models. That would help make EVs a simpler choice for more drivers.",
+          "summary": "After SPARC, Commonwealth Fusion Systems plans ARC, its first commercial-scale **fusion power plant**. A tracker of the company's plans lists first power in the early 2030s. In June 2026 the company said a global team of scientists published five peer-reviewed papers in the Journal of Plasma Physics supporting ARC's physics.\n\nARC's timeline depends on SPARC working as hoped. The company's own words are that the next phase will depend on turning SPARC's results into a repeatable design for ARC. Fusion has a long record of delays, so the date should be seen as a goal.",
+          "why": "A working fusion plant could, in principle, supply steady **carbon-free** electricity around the clock without long-lived nuclear waste of the kind fission produces. If it succeeds, it could change how grids are powered later in the 2030s and beyond. For now it is a high-risk bet, and none of it will show up on household bills soon.",
           "terms": [
             {
-              "term": "Semi-solid-state battery",
-              "meaning": "A middle step between today's liquid batteries and fully solid ones, with some liquid still inside."
+              "term": "Fusion",
+              "meaning": "A reaction that joins light atoms together to release energy, the process that powers the sun."
             },
             {
-              "term": "Small-batch production",
-              "meaning": "Making a limited number of products to test quality and gather real-world data before building at scale."
+              "term": "Grid-connected",
+              "meaning": "Feeding electricity into the same power network that supplies homes and businesses."
             }
           ],
-          "source": "Shanghai Metals Market (SMM)",
-          "url": "https://news.metal.com/newscontent/104036672-catl-all-solid-state-battery-from-trl-4-to-small-batch-production-in-2027-smm-analysis"
+          "source": "Venture Atlas",
+          "url": "https://www.ventureatlas.org/product/commonwealth-fusion-systems-sparc"
         }
       ]
     },
@@ -755,13 +755,491 @@
     },
     "world": {
       "name": "Our World",
-      "checked": "",
-      "items": []
+      "checked": "December 10, 2026",
+      "items": [
+        {
+          "band": "This Month",
+          "when": "December 13-14, 2026",
+          "title": "Geminid meteor shower peaks overnight",
+          "sure": "Confirmed",
+          "summary": "The Geminids, often called the best meteor shower of the year, **peak** on the night of December 13 to 14, 2026. A dark site can show about 120 meteors an hour. Skywatchers in the Northern Hemisphere get the best view.\n\nThe shower is active from about December 4 to 20. This year a thin waxing crescent Moon sets early, so the sky stays dark for much of the night. The meteors come from debris left by the object 3200 Phaethon and seem to radiate from the constellation Gemini.",
+          "why": "You don't need a telescope or any special gear for this one. Dress warmly, find a **dark spot** away from city lights, and give your eyes about 20 minutes to adjust. It's a free, family-friendly night out, and a good reason to look up in the middle of winter.",
+          "terms": [
+            {
+              "term": "Meteor shower",
+              "meaning": "A burst of shooting stars that happens when Earth passes through a stream of dust and grit left behind by a comet or asteroid."
+            },
+            {
+              "term": "Radiant",
+              "meaning": "The spot in the sky that the meteors appear to fly out from."
+            }
+          ],
+          "source": "The Planetary Society",
+          "url": "https://www.planetary.org/articles/your-guide-meteor-shower"
+        },
+        {
+          "band": "This Month",
+          "when": "Mid-December 2026 (no earlier than Dec 1",
+          "title": "SpaceX targets Starship Flight 16 from Texas",
+          "sure": "Likely",
+          "summary": "SpaceX is targeting no earlier than December 16, 2026 for Starship Flight 16 from its Starbase site in Texas. The rocket stack is Booster 23 and Ship 43. The ship is due to carry 26 Starlink V3 satellites. A **static-fire** engine test began on December 5.\n\nStarship is the giant, reusable rocket SpaceX is building to carry far more cargo than today's rockets. Test flight dates often slip because of weather, hardware checks and regulator sign-offs. Treat the date as a target, not a promise.",
+          "why": "Bigger, reusable rockets could make launching satellites **cheaper**. Over time that could mean wider internet coverage and more affordable space science. Starship is also part of NASA's plans to return astronauts to the Moon. A live launch is easy to watch online.",
+          "terms": [
+            {
+              "term": "Static fire",
+              "meaning": "A test where a rocket's engines are fired briefly while the rocket is held on the ground."
+            },
+            {
+              "term": "Starlink",
+              "meaning": "SpaceX's network of internet satellites in low Earth orbit."
+            }
+          ],
+          "source": "The Optimist",
+          "url": "https://theoptimist.news/spacex-starship-launch-schedule/"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "February 6, 2027",
+          "title": "A long 'ring of fire' solar eclipse crosses South America and Africa",
+          "sure": "Confirmed",
+          "summary": "On February 6, 2027, the Moon will pass in front of the Sun in an **annular** eclipse. The Moon is too far from Earth to cover the Sun fully, so a bright ring is left around its dark disk. NASA lists the greatest eclipse at about 16:00 UT. The ring phase can last up to 7 minutes 51 seconds, and the path is about 282 km wide.\n\nThe ring will be seen from southern Chile and Argentina and from coastal parts of West Africa. Places outside the narrow path see only a partial eclipse. This one is unusually long, much longer than the few minutes of totality in a typical total solar eclipse.",
+          "why": "This eclipse won't pass over the United States, so seeing the ring would take a trip abroad. Everyone can still follow live streams from observatories and science groups. It is a good chance to learn about eclipse safety. Never look at the Sun without **certified eclipse glasses**, even when most of it is covered.",
+          "terms": [
+            {
+              "term": "Annular eclipse",
+              "meaning": "An eclipse where the Moon is slightly too small in the sky to cover the whole Sun, leaving a bright ring."
+            },
+            {
+              "term": "Path of annularity",
+              "meaning": "The narrow strip of Earth where the full ring can be seen."
+            }
+          ],
+          "source": "NASA Eclipse Web Site (GSFC)",
+          "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "Through March 2027",
+          "title": "A strong El Niño is expected to shape the rest of winter",
+          "sure": "Likely",
+          "summary": "NOAA forecasters say a **strong-to-very strong El Niño** is likely to last through January to March 2027, with chances above 79%. They also see a good chance of a 'historic' event, stronger than any since 1950. El Niño is a pattern of unusually warm water in the central and eastern tropical Pacific Ocean. It is not a storm, but it can shift the odds of wet or dry weather.\n\nNOAA's winter outlook leans wetter across the southern U.S. Forecasters have more confidence in the rain and snow forecast than in the temperature forecast. No outlook can guarantee what any one town will get.",
+          "why": "A strong El Niño can change **rainfall** and storm patterns across the country. That affects travel plans, heating bills, drought relief and flood risk. Keep an eye on your local forecast. Outlooks like this show only the odds, not a certain result.",
+          "terms": [
+            {
+              "term": "El Niño",
+              "meaning": "A natural warming of the tropical Pacific Ocean that can change weather patterns around the world."
+            },
+            {
+              "term": "Outlook",
+              "meaning": "A forecast of whether a season will be warmer, cooler, wetter or drier than usual, rather than a day-by-day prediction."
+            }
+          ],
+          "source": "National Weather Service (NOAA)",
+          "url": "https://www.weather.gov/media/arx/winter/Winter%20Outlook%202026-27%20-%20November%2019,%202026.pdf"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "April 2027",
+          "title": "Europe's PLATO telescope launches to hunt Earth-like planets",
+          "sure": "Likely",
+          "summary": "The European Space Agency's PLATO spacecraft is now **planned** to launch in April 2027 on an Ariane 6 rocket from French Guiana. Earlier plans pointed to late 2026 or early 2027, so the date has moved. PLATO will use 26 cameras to watch more than 200,000 stars for tiny dips in brightness caused by planets passing in front of them.\n\nThe spacecraft is headed for a halo orbit around a point in space about 1.5 million km from Earth. Its goal is to find rocky planets, including ones in the zone around Sun-like stars where liquid water could exist. ESA says the spacecraft is built and has passed tough space-like tests.",
+          "why": "PLATO won't tell us whether anyone lives out there. It could, however, give us a better count of **Earth-sized worlds** around stars like our Sun. That helps scientists pick targets for later telescopes that study planet atmospheres. It is part of the long-running question of whether Earth is rare.",
+          "terms": [
+            {
+              "term": "Exoplanet",
+              "meaning": "A planet that orbits a star other than our Sun."
+            },
+            {
+              "term": "Habitable zone",
+              "meaning": "The range of distances from a star where a planet could be warm enough for liquid water."
+            }
+          ],
+          "source": "European Space Agency",
+          "url": "https://www.esa.int/missions/about-us/directorates/science/plato"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "April to June 2027",
+          "title": "El Niño is forecast to fade, with La Niña possible by fall",
+          "sure": "Likely",
+          "summary": "NOAA's November outlook says El Niño could last through spring 2027. Neutral conditions then become more likely between April and June. After that, NOAA's models point to a weak to moderate **La Niña** by fall 2027. La Niña is the cooler opposite phase of El Niño. The shift is not guaranteed.\n\nNOAA notes that La Niña has often followed strong El Niño events. For that reason it based its outlooks for late 2027 and early 2028 largely on typical La Niña patterns. If it plays out, the winter of 2027-28 could favor more snow in the north and warmer, drier weather in the South.",
+          "why": "Seasonal swings in the Pacific can affect **snowfall**, drought and even the hurricane season. Farmers, ski towns and water managers watch these forecasts closely. For the rest of us, they offer an early hint about how the next winter might feel. Updates come out monthly.",
+          "terms": [
+            {
+              "term": "ENSO-neutral",
+              "meaning": "The in-between state when the tropical Pacific is neither unusually warm (El Niño) nor unusually cool (La Niña)."
+            },
+            {
+              "term": "La Niña",
+              "meaning": "A natural cooling of the tropical Pacific Ocean that shifts weather patterns, often the reverse of El Niño."
+            }
+          ],
+          "source": "Rolling Out (reporting NOAA's outlook)",
+          "url": "https://rollingout.com/2026/11/29/la-nina-could-flip-winter-2027-heres-how/"
+        },
+        {
+          "band": "Next Year",
+          "when": "Summer 2027",
+          "title": "Artemis III: four astronauts test Moon landers in Earth orbit",
+          "sure": "Likely",
+          "summary": "NASA's Artemis III is planned for 2027, and NASA confirmed in October that it was on track for **summer 2027**. Four astronauts will fly in the Orion spacecraft: Randy Bresnik, Frank Rubio, Andre Douglas and Europe's Luca Parmitano. The 14-day trip stays in low Earth orbit. It is not a Moon landing.\n\nThe crew will practice meeting and docking with test versions of lunar landers from Blue Origin and SpaceX. The mission uses three rockets launched within a short time. NASA's current plan is for Artemis IV to attempt the first landing in 2028.",
+          "why": "This flight is a **dress rehearsal** for returning people to the Moon's surface. A smooth test makes the later landing safer. A rough one could push those dates back. It is a good time to follow how America's next Moon missions take shape.",
+          "terms": [
+            {
+              "term": "Low Earth orbit",
+              "meaning": "A path around Earth only a few hundred miles up, where the International Space Station flies."
+            },
+            {
+              "term": "Docking",
+              "meaning": "Joining two spacecraft together in space."
+            }
+          ],
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+        },
+        {
+          "band": "Next Year",
+          "when": "August 2, 2027",
+          "title": "'Eclipse of the century' brings up to 6 minutes of darkness",
+          "sure": "Confirmed",
+          "summary": "On August 2, 2027, a **total solar eclipse** will cross southern Spain, northern Africa and the Arabian Peninsula. The longest darkness, about 6 minutes 23 seconds, comes just southeast of Luxor, Egypt. Cádiz in southern Spain gets about 3 minutes. Around 89 million people live inside the path.\n\nThis is the longest total eclipse on easily reached land this century. A longer one will not come until 2114. Cairo is outside the path of totality and sees only a partial eclipse.",
+          "why": "The eclipse is not visible from the U.S., but many travelers are already planning trips and tours. Hotels and flights along the path can fill up early. Even if you stay home, expect major live streams and news coverage. You can learn what a **total eclipse** looks like, and why it is safe to look at only during totality.",
+          "terms": [
+            {
+              "term": "Totality",
+              "meaning": "The short period in a total eclipse when the Moon completely covers the Sun and the sky goes dark."
+            },
+            {
+              "term": "Path of totality",
+              "meaning": "The narrow strip of Earth where the Moon's darkest shadow falls and a total eclipse can be seen."
+            }
+          ],
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/solar-eclipses/where-will-the-eclipse-of-the-century-be-visible-on-aug-2-2027"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "April 13, 2029",
+          "title": "Asteroid Apophis passes closer than many satellites",
+          "sure": "Expert Forecast",
+          "summary": "On April 13, 2029, the asteroid Apophis will pass within about 32,000 km (about 20,000 miles) of Earth's surface. It is roughly 375 m across, about the size of a cruise ship. ESA says later observations ruled out any chance of impact for at least the next 100 years. The flyby is a **rare chance** to study a large asteroid up close.\n\nESA's Ramses mission aims to meet Apophis before the flyby and stay with it. To do that, it needs to launch in April 2028. NASA's OSIRIS-APEX spacecraft is expected to arrive about a month after the flyby. Telescopes on the ground will also be watching.",
+          "why": "Apophis poses no danger, but it is a real-world test for **planetary defense**. Scientists want to see how Earth's gravity stretches and shakes an asteroid. What they learn could help plan a response if a risky asteroid is ever found. In 2029, Apophis should also be a memorable sight for skywatchers.",
+          "terms": [
+            {
+              "term": "Asteroid",
+              "meaning": "A rocky or metallic body, left over from the early solar system, that orbits the Sun."
+            },
+            {
+              "term": "Planetary defense",
+              "meaning": "Work to find, track and, if ever needed, redirect asteroids that could threaten Earth."
+            }
+          ],
+          "source": "European Space Agency",
+          "url": "https://www.esa.int/Space_Safety/Planetary_Defence/Apophis"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "Late 2029",
+          "title": "IPCC's big climate science summary due",
+          "sure": "Expert Forecast",
+          "summary": "The United Nations climate science panel, the IPCC, plans to release the Synthesis Report of its Seventh Assessment Report by **late 2029**. It will pull together three Working Group reports, on the physical science, on impacts and adaptation, and on reducing emissions. The Working Group reports must be finished first.\n\nGovernments have not yet agreed on exactly when those three reports will come out. Proposals range from 2028 into 2029. The late-2029 target for the summary is the fixed point in the plan.",
+          "why": "These reports are the main scientific reference that governments, cities and businesses use for climate planning. They shape guidance on topics such as **sea level**, heat, flooding and how to adapt. The final summary is written in plain language for decision-makers. Expect big news coverage when each report arrives.",
+          "terms": [
+            {
+              "term": "IPCC",
+              "meaning": "The Intergovernmental Panel on Climate Change, a UN body that reviews and summarizes climate research from around the world."
+            },
+            {
+              "term": "Synthesis Report",
+              "meaning": "The final report in each cycle, which combines the findings of the earlier reports into one summary."
+            }
+          ],
+          "source": "IPCC",
+          "url": "https://www.ipcc.ch/assessment-report/ar7/"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "April 2030",
+          "title": "Europa Clipper reaches Jupiter to study an ocean moon",
+          "sure": "Expert Forecast",
+          "summary": "NASA's Europa Clipper is due to reach Jupiter in **April 2030**, after a trip of about 1.8 billion miles. Its last planetary boost was an Earth flyby on December 3, 2026. Once in orbit around Jupiter, it will make 49 close passes of the moon Europa.\n\nEuropa hides a global ocean under its icy shell. Scientists estimate it holds more than twice the water of all Earth's oceans. The mission is built to check whether Europa has the right conditions to support life. It will not land on the moon.",
+          "why": "Europa Clipper cannot find life directly. It can show whether a world with a **hidden ocean** has the ingredients and energy life would need. A positive answer would shape where future missions go. It would also change how we think about how common life might be.",
+          "terms": [
+            {
+              "term": "Gravity assist",
+              "meaning": "Using a planet's gravity to gain speed and change course without burning much fuel."
+            },
+            {
+              "term": "Flyby",
+              "meaning": "A close pass by a moon or planet without going into orbit around it."
+            }
+          ],
+          "source": "NASA Science",
+          "url": "https://science.nasa.gov/mission/europa-clipper/"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "July 2031",
+          "title": "Europe's JUICE spacecraft arrives at Jupiter",
+          "sure": "Expert Forecast",
+          "summary": "The European Space Agency's Jupiter Icy Moons Explorer, called JUICE, is scheduled to reach Jupiter in **July 2031**. It launched in April 2023 and takes a long route with several planetary gravity assists. When it arrives, it will join NASA's Europa Clipper at Jupiter.\n\nJUICE will study three of Jupiter's ocean-bearing moons: Europa, Ganymede and Callisto. It will focus mostly on Ganymede and Callisto, with two flybys of Europa. Together the two spacecraft will study the Jupiter system at the same time.",
+          "why": "Two missions looking at Jupiter's icy moons can cross-check each other's findings. That makes the results more **reliable**. The data could also show how common ocean worlds are in our solar system. Many scientists think these moons are among the best places to search for life beyond Earth.",
+          "terms": [
+            {
+              "term": "Ganymede",
+              "meaning": "Jupiter's largest moon and the biggest moon in the solar system."
+            },
+            {
+              "term": "Ocean world",
+              "meaning": "A planet or moon thought to have a large body of liquid water, often under an icy crust."
+            }
+          ],
+          "source": "Sky & Telescope",
+          "url": "https://skyandtelescope.org/astronomy-news/nasas-europa-clipper-flies-past-earth-on-way-to-jupiter/"
+        }
+      ]
     },
     "wellbeing": {
       "name": "Well-Being",
-      "checked": "",
-      "items": []
+      "checked": "December 10, 2026",
+      "items": [
+        {
+          "band": "This Month",
+          "when": "December 31, 2026",
+          "title": "Temporary telehealth rules for ADHD and anxiety medicines end as a permanent rule takes over",
+          "sure": "Confirmed",
+          "summary": "The pandemic-era **telehealth** flexibilities that let doctors prescribe some controlled medicines by video stay in place only through December 31, 2026. The Drug Enforcement Administration finalized a permanent replacement on November 30, published it in the Federal Register on December 2, and it takes effect January 1, 2027. The medicines covered include Adderall and Ritalin for ADHD, and Xanax and Klonopin for anxiety and other conditions.\n\nThe new rule creates a special telemedicine registration for qualified prescribers. Prescribers who already hold a DEA registration can keep prescribing by live two-way video through August 15, 2027, while the new application system is set up. The DEA expects its online application portal to open by June 15, 2027.",
+          "why": "For people who get ADHD or anxiety medicine through online or phone-based psychiatry, this decides whether **remote care** can continue. Patients are not expected to lose access on January 1, but providers face new **registration** steps, so it is worth asking your prescriber how they are preparing.",
+          "terms": [
+            {
+              "term": "Telehealth",
+              "meaning": "Getting medical care by video or phone instead of visiting a clinic in person."
+            },
+            {
+              "term": "Controlled substances",
+              "meaning": "Medicines with a risk of misuse, such as some stimulants and anti-anxiety drugs, that are tightly regulated by the government."
+            }
+          ],
+          "source": "KTNV (with Sunday Guardian and East Coast Telepsychiatry)",
+          "url": "https://www.ktnv.com/news/new-federal-telehealth-rule-could-make-it-easier-for-nevadans-to-access-adhd-and-anxiety-medications"
+        },
+        {
+          "band": "This Month",
+          "when": "December 2026",
+          "title": "Study of a healthy-aging program for older adults in senior centers is due to finish",
+          "sure": "Likely",
+          "summary": "George Mason University is running a clinical trial called ageWELL in the Community Together (aCT). The registry lists the trial as testing an aging-healthy program for older adults delivered by community health workers in senior centers, with an estimated primary completion date of December 2026. Its funding record names the National Foundation to End Senior Hunger.\n\nThis date is an estimate and could shift. The registry entry, last verified in February 2026, showed the study as not yet recruiting with an estimated April 2026 start. Finishing data collection would not mean results are published right away. Results usually come months later.",
+          "why": "Programs delivered in familiar places like senior centers could be an affordable way to spread **healthy aging** habits. If the trial shows benefits, similar **community-based** programs could reach more older adults.",
+          "terms": [
+            {
+              "term": "Primary completion date",
+              "meaning": "The date when the last participant has been checked for the study's main outcome."
+            },
+            {
+              "term": "Community health worker",
+              "meaning": "A trained local helper who connects people to health information and services."
+            }
+          ],
+          "source": "ClinicalTrials.gov (U.S. National Library of Medicine)",
+          "url": "https://clinicaltrials.gov/study/NCT07428174"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "January 1, 2027",
+          "title": "Medicare's 2027 payment rules boost pay for mental health team care",
+          "sure": "Confirmed",
+          "summary": "CMS finalized its 2027 Medicare physician fee schedule on November 4. It raises payment for psychiatric collaborative care and extends higher valuations for timed behavioral health services to tobacco cessation and substance use intervention. The final rule takes effect January 1, 2027.\n\nThe picture is mixed. One analysis says the main conversion factor drops 2.31 percent, while the 19.1 percent psychotherapy increase is completed and collaborative care values rise. The rules also keep tele-mental health free of an in-person visit requirement through December 31, 2027.",
+          "why": "Better pay for **collaborative care** may encourage more primary care offices to offer mental health support. That could mean shorter waits and easier **psychotherapy** access for Medicare patients, though overall physician payment cuts could affect how practices operate.",
+          "terms": [
+            {
+              "term": "Collaborative care",
+              "meaning": "A team approach where a primary care doctor, a care manager and a psychiatrist work together on a patient's mental health."
+            },
+            {
+              "term": "Conversion factor",
+              "meaning": "The dollar amount Medicare uses to turn its service point values into actual payments to doctors."
+            }
+          ],
+          "source": "Becker's Behavioral Health",
+          "url": "https://www.beckersbehavioralhealth.com/behavioral-health-government-policies/cms-finalizes-2027-medicare-physician-fee-schedule-what-bh-leaders-need-to-know/"
+        },
+        {
+          "band": "Next 3 Months",
+          "when": "February 19–22, 2027",
+          "title": "Sleep Research Society hosts its Advances in Sleep and Circadian Science meeting in Austin",
+          "sure": "Confirmed",
+          "summary": "The Sleep Research Society's Advances in Sleep and Circadian Science 2027 meeting runs February 19–22, 2027, at the AT&T Hotel and Conference Center in Austin, Texas. The regular poster call closed on October 28, 2026, and a short window for late-breaking poster abstracts runs to December 13.\n\nThe meeting is a science-focused gathering for researchers who study sleep and the body clock. It is one of the first places new sleep findings of 2027 may be shared before the larger SLEEP meeting in June.",
+          "why": "Research on sleep timing, shift work and sleep loss often shows up here before it reaches health news. Findings could shape everyday advice on **sleep schedules**, light exposure and **workplace** hours.",
+          "terms": [
+            {
+              "term": "Circadian",
+              "meaning": "Relating to the roughly 24-hour internal clock that guides sleep, hunger and alertness."
+            },
+            {
+              "term": "Late-breaking abstract",
+              "meaning": "A short research summary accepted after the normal deadline because the results are very new."
+            }
+          ],
+          "source": "Med-Rise (listing of Sleep Research Society meeting)",
+          "url": "https://med-rise.com/medicine/conferences/"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "April 16, 2027",
+          "title": "988 crisis texts are due to be routed by caller location",
+          "sure": "Confirmed",
+          "summary": "As of March 2026, 988 calls are generally routed to local crisis centers by the caller's approximate location, while texts and chats are routed by area code or zip code. Under a Federal Communications Commission rule, nationwide wireless providers must send location data with texts to 988 by April 16, 2027, and smaller providers by October 16, 2028.\n\nSAMHSA, the federal mental health agency, has a similar goal to begin routing texts using available georouting data by April 16, 2027. Whether it does so on time will be worth watching.",
+          "why": "Someone who moves or keeps an out-of-state phone number could currently be connected to a distant center. **Location-based routing** for texts should help more people reach nearby counselors who know local **crisis** resources.",
+          "terms": [
+            {
+              "term": "Georouting",
+              "meaning": "Using a caller's approximate physical location to send them to the nearest crisis center."
+            },
+            {
+              "term": "SAMHSA",
+              "meaning": "The Substance Abuse and Mental Health Services Administration, the U.S. agency that oversees the 988 Lifeline."
+            }
+          ],
+          "source": "U.S. Government Accountability Office",
+          "url": "https://files.gao.gov/reports/GAO-26-108114/index.html"
+        },
+        {
+          "band": "Next 6 Months",
+          "when": "June 6–9, 2027",
+          "title": "SLEEP 2027, the biggest U.S. sleep science meeting, opens in Denver",
+          "sure": "Confirmed",
+          "summary": "SLEEP 2027 is the 41st annual meeting of the Associated Professional Sleep Societies, a joint venture of the American Academy of Sleep Medicine and the Sleep Research Society. It runs June 6–9, 2027, in Denver. Registration will open in January 2027.\n\nThe meeting's website lists more than 6,000 attendees, 1,500 abstracts and over 150 sessions and workshops. New studies on insomnia, sleep apnea, teen sleep and shift work are often first presented here.",
+          "why": "Many sleep headlines of the following months start at this meeting. Results on **sleep apnea** treatment, **insomnia** therapy and sleep and aging could change the advice doctors give you.",
+          "terms": [
+            {
+              "term": "Sleep apnea",
+              "meaning": "A condition where breathing repeatedly stops and starts during sleep."
+            },
+            {
+              "term": "Abstract",
+              "meaning": "A short summary of a research study submitted to a scientific meeting."
+            }
+          ],
+          "source": "American Academy of Sleep Medicine",
+          "url": "https://aasm.org/event/sleep-2027/"
+        },
+        {
+          "band": "Next Year",
+          "when": "September 10–15, 2027",
+          "title": "World Sleep 2027 congress brings global sleep researchers together",
+          "sure": "Likely",
+          "summary": "A conference listing shows World Sleep 2027 scheduled for September 10–15, 2027. World Sleep is a global congress, so it draws researchers from many countries rather than only the U.S.\n\nThe listing gives only the dates, and I could not confirm the venue or program from an organizer page. Check the organizer's site for details closer to the date.",
+          "why": "International sleep meetings help set shared views on issues like **sleep disorders**, screen use and **night-shift** health. Their findings can feed into public health advice in many countries.",
+          "terms": [
+            {
+              "term": "Congress",
+              "meaning": "A large professional meeting where experts present research and compare findings."
+            }
+          ],
+          "source": "Congress Agenda (conference listing)",
+          "url": "https://congressagenda.com/congress/sleep-2027"
+        },
+        {
+          "band": "Next Year",
+          "when": "December 31, 2027",
+          "title": "Medicare's no-in-person-visit rule for tele-mental health is set to expire",
+          "sure": "Confirmed",
+          "summary": "CMS rule text now says the in-person visit requirement for mental health telehealth does not apply through December 31, 2027, and audio-only visits to a patient at home are allowed on or before that date. Rural health clinics and federally qualified health centers received a matching change.\n\nDecember 31, 2027 is the last day for tele-mental health without an in-person visit and for home audio-only visits, unless Congress acts again. Past deadlines like this have been extended before, so the outcome is not certain.",
+          "why": "Many Medicare patients rely on video or phone therapy, especially in rural areas or with limited mobility. A lapse could bring back **in-person** requirements, so watch for **Congress** action during 2027.",
+          "terms": [
+            {
+              "term": "Audio-only visit",
+              "meaning": "A medical appointment held by phone without video."
+            },
+            {
+              "term": "Federally qualified health center",
+              "meaning": "A community clinic that receives federal funding to serve people regardless of ability to pay."
+            }
+          ],
+          "source": "Saint Health Group",
+          "url": "https://www.sainthealthgroup.com/blog/medicare-behavioral-health-2027-payment-changes"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "2028",
+          "title": "Third edition of U.S. Physical Activity Guidelines expected",
+          "sure": "Expert Forecast",
+          "summary": "Planning is underway for the third edition of the Physical Activity Guidelines for Americans, anticipated for release in 2028. The Department of Health and Human Services reviews the evidence on physical activity and health every 10 years.\n\nAn advisory committee of academic experts runs systematic literature reviews and summarizes them in a scientific report, which the federal government then uses to write the guidelines. Wearable devices such as accelerometers have changed how activity is measured and are a new area for the guidelines.",
+          "why": "These guidelines shape how much and what kinds of **exercise** doctors, employers and schools recommend. The update could bring new advice informed by **wearable** data on movement through the day.",
+          "terms": [
+            {
+              "term": "Advisory committee",
+              "meaning": "A group of outside experts that reviews research and gives recommendations to the government."
+            },
+            {
+              "term": "Accelerometer",
+              "meaning": "A small sensor, often in a fitness tracker, that measures how much you move."
+            }
+          ],
+          "source": "Translational Journal of the American College of Sports Medicine",
+          "url": "https://journals.lww.com/acsm-tj/fulltext/2025/01170/call_to_action__contribute_to_the_development_of.1.aspx"
+        },
+        {
+          "band": "2 to 3 Years",
+          "when": "2029",
+          "title": "UN's final impact report on the Decade of Healthy Ageing is due",
+          "sure": "Expert Forecast",
+          "summary": "WHO is asked to report on progress of the Decade of Healthy Ageing (2021–2030) through updates in 2023, 2026 and 2029. The mid-term report was sent to the UN General Assembly on September 28, 2026.\n\nThe 2023 progress report said a final impact report would be released in 2029. The Decade's four action areas are changing perceptions of age and ageing, building age-friendly communities, delivering person-centered integrated care, and improving access to long-term care.",
+          "why": "The report will show whether countries are making it easier to **age well**, from age-friendly neighborhoods to **long-term care**. Its findings could guide national plans for older people, including in the U.S.",
+          "terms": [
+            {
+              "term": "Age-friendly community",
+              "meaning": "A place designed so older people can get around, stay active and take part in community life."
+            },
+            {
+              "term": "Long-term care",
+              "meaning": "Ongoing help with daily activities for people who cannot fully manage on their own."
+            }
+          ],
+          "source": "World Health Organization",
+          "url": "https://www.who.int/news/item/22-11-2023-united-nations-agencies-launch-first-report-on-the-decade-of-healthy-ageing--2021-2030"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "2030",
+          "title": "XPRIZE Healthspan names a winner for treatments that restore function with age",
+          "sure": "Expert Forecast",
+          "summary": "From 2026 to 2029, finalists will run clinical trials lasting up to a year each, testing therapies meant to restore muscle, cognition and immune function in adults aged 50 to 90. The finalist trials must conclude by December 2029.\n\nFinals judging is scheduled for the third and fourth quarters of 2030. The competition culminates in 2030, when the grand prize winner is awarded up to $81 million.",
+          "why": "This is a public test of whether treatments aimed at the **biology of aging** can make older adults measurably stronger and sharper. It may shape how future **longevity** treatments are judged, but it will not change medical practice quickly.",
+          "terms": [
+            {
+              "term": "Healthspan",
+              "meaning": "The number of years a person stays healthy and functional, as opposed to total lifespan."
+            },
+            {
+              "term": "Therapeutic",
+              "meaning": "A treatment, such as a medicine, meant to improve a health condition."
+            }
+          ],
+          "source": "XPRIZE",
+          "url": "https://www.xprize.org/news/20-healthspan-finalist-teams-advance-in-the-race-to-extend-healthy-aging"
+        },
+        {
+          "band": "3 to 5 Years",
+          "when": "By 2030",
+          "title": "WHO's 2030 mental health goals: fewer suicides, care in every clinic",
+          "sure": "Expert Forecast",
+          "summary": "The WHO Comprehensive Mental Health Action Plan 2013–2030 aims to cut the rate of suicide by one third by 2030. It also targets 80 percent of countries integrating mental health into primary health care and having at least two national mental health promotion and prevention programs.\n\nThe WHO's Mental Health Atlas 2024 indicates that progress toward the targets remains short of what is needed. Another target is for global mental health research output to double by 2030.",
+          "why": "These goals set the yardstick for how countries, including the U.S., are judged on **mental health** care. If they are met, getting help for depression or anxiety could be as routine as seeing your regular doctor, with better **suicide prevention** too.",
+          "terms": [
+            {
+              "term": "Primary health care",
+              "meaning": "Everyday care from a family doctor or local clinic, usually the first place people go with a health concern."
+            },
+            {
+              "term": "Prevention and promotion programs",
+              "meaning": "Efforts to keep people mentally well and stop problems before they start, rather than only treating illness."
+            }
+          ],
+          "source": "World Health Organization",
+          "url": "https://iris.who.int/server/api/core/bitstreams/5897b3c7-2848-47a7-ba22-0a7902342a81/content"
+        }
+      ]
     }
   }
 }
