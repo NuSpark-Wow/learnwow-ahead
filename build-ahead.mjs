@@ -1,0 +1,143 @@
+// What's Next: Learn...Wow! News Ahead — weekly content builder
+// Runs in GitHub Actions. Searches the web for each category and writes ahead.json.
+// If a category fails, the previous week's items for that category are kept.
+
+import fs from 'node:fs';
+
+const KEY = process.env.ANTHROPIC_API_KEY;
+const MODEL = process.env.AHEAD_MODEL || 'claude-sonnet-5-5';
+const FILE = 'ahead.json';
+
+if (!KEY) {
+  console.error('Missing ANTHROPIC_API_KEY');
+  process.exit(1);
+}
+
+const BANDS = ['This Month', 'Next 3 Months', 'Next 6 Months', 'Next Year', '2 to 3 Years', '3 to 5 Years'];
+
+const CATS = [
+  { id: 'science', name: 'Science', focus: 'general science: physics, chemistry, biology, materials, big research projects and discoveries expected to report results' },
+  { id: 'medical', name: 'Medical', focus: 'medicine and health care: new treatments, drug approval decisions, clinical trial results due, new medical devices, public health programs' },
+  { id: 'technology', name: 'Technology', focus: 'consumer and industrial technology (not AI-focused): devices, chips, batteries, cars and EVs, robots, quantum computing, wireless, energy tech' },
+  { id: 'ai', name: 'AI', focus: 'artificial intelligence: new AI models and products, AI rules taking effect, AI in everyday life, research milestones' },
+  { id: 'world', name: 'Our World', focus: 'earth science, space and weather: space missions and launches, eclipses and sky events, climate and weather outlooks, oceans, natural world (not general science)' },
+  { id: 'wellbeing', name: 'Well-Being', focus: 'mental health and general wellness: new research due, wellness programs, sleep, fitness, healthy aging, workplace well-being trends' }
+];
+
+function today() {
+  return new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'America/New_York' });
+}
+
+function buildPrompt(cat) {
+  return `Today is ${today()}. You are the researcher for "What's Next: Learn...Wow! News Ahead," a family-friendly learning website for curious adults in the United States.
+
+Category: ${cat.name} — ${cat.focus}.
+
+Use web search to find 12 real, upcoming things in this category, ordered from closest to farthest away. Exactly 2 items for each of these 6 time bands, counted from today:
+1. "This Month"
+2. "Next 3 Months"
+3. "Next 6 Months"
+4. "Next Year"
+5. "2 to 3 Years"
+6. "3 to 5 Years"
+
+Rules:
+- Every item must be backed by a real source you found in this search (an announced date, an official plan, a scheduled launch, a rule taking effect, a trial due to report, a published roadmap or expert report). Do not guess or invent anything.
+- Bands 1-4: use "Confirmed" if a date or event is officially set, "Likely" if it is planned or widely expected but not locked in.
+- Bands 5-6: use "Expert Forecast", based on published roadmaps, agency plans or expert reports.
+- National or global topics, not local. No politics, elections, crime, war, or anything sexual, reproductive or graphic.
+- Write in plain English for a general adult reader. In "summary" and "why", wrap 2-3 key words in **double asterisks** to bold them.
+- "summary": 2 short paragraphs (separate them with a blank line) explaining what is expected and the background.
+- "why": 1 paragraph on what it could change for everyday people.
+- "terms": 1-2 plain-English definitions of harder words used in the item.
+- "when": a short, human date like "January 2027", "Spring 2027", "Late 2028" or "By 2030".
+- "source": the publisher name. "url": the page you found it on.
+
+Reply with ONLY this JSON, nothing before or after it:
+{"items":[{"band":"This Month","when":"","title":"","sure":"Confirmed","summary":"","why":"","terms":[{"term":"","meaning":""}],"source":"","url":""}]}`;
+}
+
+async function callClaude(messages) {
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: {
+      'x-api-key': KEY,
+      'anthropic-version': '2023-06-01',
+      'content-type': 'application/json'
+    },
+    body: JSON.stringify({
+      model: MODEL,
+      max_tokens: 16000,
+      tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 12 }],
+      messages
+    })
+  });
+  if (!res.ok) throw new Error(`API ${res.status}: ${await res.text()}`);
+  return res.json();
+}
+
+async function research(cat) {
+  const messages = [{ role: 'user', content: buildPrompt(cat) }];
+  let data = await callClaude(messages);
+  // Long searches can pause; continue up to 3 times.
+  for (let i = 0; i < 3 && data.stop_reason === 'pause_turn'; i++) {
+    messages.push({ role: 'assistant', content: data.content });
+    data = await callClaude(messages);
+  }
+  const text = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n');
+  const start = text.indexOf('{');
+  const end = text.lastIndexOf('}');
+  if (start < 0 || end < 0) throw new Error('No JSON in reply');
+  const parsed = JSON.parse(text.slice(start, end + 1));
+  const items = (parsed.items || [])
+    .filter(it => it && it.title && it.summary && BANDS.includes(it.band) && /^https?:\/\//.test(it.url || ''))
+    .map(it => ({
+      band: it.band,
+      when: String(it.when || '').slice(0, 40),
+      title: String(it.title).slice(0, 160),
+      sure: ['Confirmed', 'Likely', 'Expert Forecast'].includes(it.sure) ? it.sure : (BANDS.indexOf(it.band) >= 4 ? 'Expert Forecast' : 'Likely'),
+      summary: String(it.summary),
+      why: String(it.why || ''),
+      terms: Array.isArray(it.terms) ? it.terms.filter(t => t && t.term && t.meaning).slice(0, 3) : [],
+      source: String(it.source || 'Source'),
+      url: it.url
+    }))
+    .sort((a, b) => BANDS.indexOf(a.band) - BANDS.indexOf(b.band));
+  if (items.length < 6) throw new Error(`Only ${items.length} usable items`);
+  return items;
+}
+
+async function main() {
+  let old = { categories: {} };
+  try { old = JSON.parse(fs.readFileSync(FILE, 'utf8')); } catch {}
+
+  const out = { updated: new Date().toISOString(), checked: today(), bands: BANDS, categories: {} };
+  let anyNew = false;
+
+  for (const cat of CATS) {
+    try {
+      console.log(`Researching ${cat.name}...`);
+      const items = await research(cat);
+      out.categories[cat.id] = { name: cat.name, checked: today(), items };
+      anyNew = true;
+      console.log(`  ${items.length} items`);
+    } catch (err) {
+      console.error(`  ${cat.name} failed: ${err.message}`);
+      if (old.categories && old.categories[cat.id]) {
+        out.categories[cat.id] = old.categories[cat.id];
+        console.log('  kept last week\'s items');
+      } else {
+        out.categories[cat.id] = { name: cat.name, checked: '', items: [] };
+      }
+    }
+  }
+
+  if (!anyNew) {
+    console.error('No category updated; leaving file unchanged.');
+    process.exit(1);
+  }
+  fs.writeFileSync(FILE, JSON.stringify(out, null, 2));
+  console.log('Wrote ahead.json');
+}
+
+main();

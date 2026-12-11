@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's Next: Learn...Wow! News Ahead</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy1:#2155a8; --navy2:#13306b; --gold:#f2c35a; --line:rgba(160,195,255,.55);
+    --card:#ffffff; --ink:#1b2440; --muted:#5d6a86;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:transparent;font-family:Inter,Arial,sans-serif;color:#fff}
+  .box{background:linear-gradient(180deg,var(--navy1),var(--navy2));padding:34px 22px 30px;border-radius:0}
+  h1{font-family:Merriweather,Georgia,serif;font-weight:900;text-align:center;margin:0 0 6px;font-size:clamp(26px,5.6vw,42px);line-height:1.15}
+  h1 .gold{color:var(--gold)}
+  .sub{text-align:center;color:#cfe0ff;font-size:15px;margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px;margin:0 auto}
+  .btn{background:rgba(255,255,255,.04);border:2px solid var(--line);border-radius:22px;color:#fff;padding:20px 10px;cursor:pointer;font:800 clamp(18px,3.6vw,26px) Inter,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px;transition:.2s}
+  .btn .ico{font-size:clamp(30px,6vw,40px);line-height:1}
+  .btn:hover,.btn.active{background:rgba(242,195,90,.16);border-color:var(--gold)}
+  .panel{position:relative;display:none;max-width:900px;margin:22px auto 0;background:#0e2452;border:2px solid var(--gold);border-radius:20px;overflow:hidden}
+  .panel.open{display:block}
+  .phead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#0b1d43;border-bottom:1px solid rgba(255,255,255,.12)}
+  .ptitle{font:900 20px Merriweather,Georgia,serif}
+  .ptitle small{display:block;font:500 12px Inter,Arial,sans-serif;color:#b9cdf3;margin-top:3px}
+  .ctrls{display:flex;flex-wrap:wrap;gap:6px}
+  .ctrl{background:#1d3b7a;border:1px solid #3d63b3;color:#fff;border-radius:999px;padding:7px 12px;font:700 13px Inter,Arial,sans-serif;cursor:pointer}
+  .ctrl:hover{background:#2a4f9c}
+  .ctrl.on{background:var(--gold);color:#13306b;border-color:var(--gold)}
+  .scroller{height:540px;overflow-y:auto;padding:18px 16px 40px 16px;scroll-behavior:auto;-webkit-overflow-scrolling:touch}
+  .tl{position:relative;padding-left:26px}
+  .tl:before{content:"";position:absolute;left:8px;top:6px;bottom:0;width:4px;border-radius:4px;background:linear-gradient(180deg,#f2c35a 0%,#f2c35a 20%,#9fb4dd 60%,#4c5f88 100%)}
+  .band{position:relative;margin:6px 0 12px}
+  .band .dot{position:absolute;left:-26px;top:3px;width:20px;height:20px;border-radius:50%;border:4px solid #0e2452}
+  .band h2{margin:0;font:800 13px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+  .card{background:var(--card);color:var(--ink);border-radius:16px;padding:16px 16px 14px;margin:0 0 16px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+  .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+  .badge{font:800 11px Inter,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+  .b-Confirmed{background:#d6f5e2;color:#0f6b3a}
+  .b-Likely{background:#fff0c9;color:#7a5600}
+  .b-Expert{background:#e7e3fb;color:#4b3b9c}
+  .when{font:700 13px Inter,Arial,sans-serif;color:var(--muted)}
+  .card h3{margin:0 0 8px;font:900 19px/1.3 Merriweather,Georgia,serif}
+  .card p{margin:0 0 10px;font-size:15.5px;line-height:1.6}
+  .card strong{color:#13306b}
+  .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
+  .src{font-size:11.5px;color:var(--muted)}
+  .src a{color:var(--muted)}
+  .why{background:#13306b;color:#fff;border:0;border-radius:999px;padding:8px 14px;font:800 13px Inter,Arial,sans-serif;cursor:pointer}
+  .why:hover{background:#2155a8}
+  .note{font-size:11.5px;color:#8a93a8;font-style:italic;margin-top:6px}
+  /* fade as the timeline moves further out */
+  .f0 .card{background:#ffffff}
+  .f1 .card{background:#fbfcff}
+  .f2 .card{background:#f5f7fc}
+  .f3 .card{background:#eef2f9}
+  .f4 .card{background:#e6ebf4}
+  .f5 .card{background:#dee4ef}
+  .end{text-align:center;color:#b9cdf3;font-size:14px;padding:10px 0 30px}
+  .empty{padding:40px 20px;text-align:center;color:#cfe0ff;font-size:16px;line-height:1.6}
+  /* Why It Matters window */
+  .modal{position:absolute;inset:0;background:rgba(5,14,35,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:50}
+  .modal.open{display:flex}
+  .mbox{background:#fff;color:var(--ink);max-width:620px;width:100%;max-height:92%;overflow:auto;border-radius:20px;padding:22px;border-top:8px solid var(--gold)}
+  .mbox .lbl{font:800 12px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a07400;margin-bottom:6px}
+  .mbox h3{margin:0 0 12px;font:900 21px/1.3 Merriweather,Georgia,serif}
+  .mbox p{font-size:16px;line-height:1.65;margin:0 0 14px}
+  .mbox strong{color:#13306b}
+  .terms{background:#f3f6fc;border-radius:14px;padding:12px 14px;margin:6px 0 16px}
+  .terms h4{margin:0 0 6px;font:800 13px Inter,Arial,sans-serif;color:#13306b;text-transform:uppercase;letter-spacing:.08em}
+  .terms div{font-size:15px;line-height:1.55;margin:4px 0}
+  .mclose{background:#13306b;color:#fff;border:0;border-radius:999px;padding:10px 20px;font:800 14px Inter,Arial,sans-serif;cursor:pointer}
+  @media (max-width:520px){
+    .box{padding:28px 14px 24px}
+    .grid{gap:12px}
+    .scroller{height:500px;padding:14px 10px 30px}
+    .card{padding:14px}
+  }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>What's Next:<br><span class="gold">Learn...Wow!</span> News Ahead</h1>
+  <p class="sub">Start with this month and scroll into the next 5 years.</p>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="panel" id="panel">
+    <div class="phead">
+      <div class="ptitle" id="ptitle">Science<small id="pchecked"></small></div>
+      <div class="ctrls">
+        <button class="ctrl" id="pauseBtn">⏸ Pause</button>
+        <button class="ctrl" data-speed="0.35">Slow</button>
+        <button class="ctrl on" data-speed="0.7">Medium</button>
+        <button class="ctrl" data-speed="1.3">Fast</button>
+        <button class="ctrl" id="startBtn">⤒ Back to Start</button>
+        <button class="ctrl" id="closeBtn">✕ Close</button>
+      </div>
+    </div>
+    <div class="scroller" id="scroller"></div>
+    <div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="mbox">
+    <div class="lbl">Why It Matters</div>
+    <h3 id="mtitle"></h3>
+    <div id="mbody"></div>
+    <button class="mclose" id="mclose">Close and keep scrolling</button>
+  </div>
+</div>
+  </div>
+</div>
+
+<script>
+const CATS = [
+  {id:'science', name:'Science', ico:'🔬'},
+  {id:'medical', name:'Medical', ico:'🩺'},
+  {id:'technology', name:'Technology', ico:'💻'},
+  {id:'ai', name:'AI', ico:'🤖'},
+  {id:'world', name:'Our World', ico:'🌍'},
+  {id:'wellbeing', name:'Well-Being', ico:'🌿'}
+];
+const BANDS = ['This Month','Next 3 Months','Next 6 Months','Next Year','2 to 3 Years','3 to 5 Years'];
+const DOTS = ['#f2c35a','#f2c35a','#e3c47c','#b8c6e3','#8fa3cc','#6b7fa8'];
+const BANDCOLOR = ['#f2c35a','#f2c35a','#ecd08f','#c9d6f0','#a9badc','#8fa1c6'];
+
+let startAt = 0, DATA = null, current = null, paused = false, speed = 0.7, userHold = false, rafId = null, acc = 0;
+const grid = document.getElementById('grid');
+const panel = document.getElementById('panel');
+const scroller = document.getElementById('scroller');
+const pauseBtn = document.getElementById('pauseBtn');
+
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function rich(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');}
+function paras(s){return String(s||'').split(/\n\s*\n/).filter(Boolean).map(p=>'<p>'+rich(p.trim())+'</p>').join('');}
+
+CATS.forEach(c=>{
+  const b=document.createElement('button');
+  b.className='btn'; b.dataset.id=c.id;
+  b.innerHTML='<span class="ico">'+c.ico+'</span>'+esc(c.name);
+  b.onclick=()=>openCat(c.id);
+  grid.appendChild(b);
+});
+
+fetch('ahead.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;}).catch(()=>{DATA={categories:{}};});
+
+function openCat(id){
+  if(current===id && panel.classList.contains('open')){closePanel();return;}
+  current=id;
+  document.querySelectorAll('.btn').forEach(b=>b.classList.toggle('active',b.dataset.id===id));
+  const cat=CATS.find(c=>c.id===id);
+  const block=(DATA&&DATA.categories&&DATA.categories[id])||null;
+  const checked=(block&&block.checked)||(DATA&&DATA.checked)||'';
+  document.getElementById('ptitle').innerHTML=cat.ico+' '+esc(cat.name)+' — What\'s Next<small id="pchecked">'+(checked?'Last checked '+esc(checked):'')+'</small>';
+  render(block,checked);
+  panel.classList.add('open');
+  scroller.scrollTop=0; acc=0; startAt=Date.now()+2500;
+  setPaused(false);
+  setTimeout(()=>panel.scrollIntoView({behavior:'smooth',block:'start'}),50);
+  sendHeight();
+}
+
+function render(block,checked){
+  if(!block||!block.items||!block.items.length){
+    scroller.innerHTML='<div class="empty">The first look ahead for this topic is being researched.<br>Check back soon.</div>';
+    return;
+  }
+  let html='<div class="tl">';
+  BANDS.forEach((band,i)=>{
+    const items=block.items.filter(it=>it.band===band);
+    if(!items.length) return;
+    html+='<div class="f'+i+'"><div class="band"><span class="dot" style="background:'+DOTS[i]+'"></span><h2 style="color:'+BANDCOLOR[i]+'">'+esc(band)+'</h2></div>';
+    items.forEach(it=>{
+      const idx=block.items.indexOf(it);
+      const bcls=it.sure==='Expert Forecast'?'b-Expert':'b-'+esc(it.sure);
+      html+='<div class="card">'
+        +'<div class="meta"><span class="badge '+bcls+'">'+esc(it.sure)+'</span><span class="when">'+esc(it.when)+'</span></div>'
+        +'<h3>'+esc(it.title)+'</h3>'
+        +paras(it.summary)
+        +'<div class="foot"><span class="src">Source: <a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.source)+'</a></span>'
+        +'<button class="why" data-i="'+idx+'">Why It Matters</button></div>'
+        +'<div class="note">Plans can change.'+(checked?' Last checked '+esc(checked)+'.':'')+'</div>'
+        +'</div>';
+    });
+    html+='</div>';
+  });
+  html+='</div><div class="end">That\'s the view 5 years out. Back to the start in a moment…</div>';
+  scroller.innerHTML=html;
+  scroller.querySelectorAll('.why').forEach(b=>b.onclick=()=>openWhy(block.items[+b.dataset.i]));
+}
+
+function openWhy(it){
+  setPaused(true);
+  document.getElementById('mtitle').textContent=it.title;
+  let body=paras(it.why||'More details coming soon.');
+  if(it.terms&&it.terms.length){
+    body+='<div class="terms"><h4>Words to Know</h4>'+it.terms.map(t=>'<div><strong>'+esc(t.term)+':</strong> '+esc(t.meaning)+'</div>').join('')+'</div>';
+  }
+  document.getElementById('mbody').innerHTML=body;
+  document.getElementById('modal').classList.add('open');
+}
+function closeWhy(){document.getElementById('modal').classList.remove('open');setPaused(false);}
+document.getElementById('mclose').onclick=closeWhy;
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closeWhy();};
+
+function setPaused(p){paused=p;pauseBtn.textContent=p?'▶ Play':'⏸ Pause';pauseBtn.classList.toggle('on',p);}
+pauseBtn.onclick=()=>setPaused(!paused);
+document.querySelectorAll('[data-speed]').forEach(b=>b.onclick=()=>{
+  speed=parseFloat(b.dataset.speed);
+  document.querySelectorAll('[data-speed]').forEach(x=>x.classList.toggle('on',x===b));
+  setPaused(false);
+});
+document.getElementById('startBtn').onclick=()=>{scroller.scrollTo({top:0,behavior:'smooth'});acc=0;startAt=Date.now()+2500;};
+function closePanel(){panel.classList.remove('open');current=null;document.querySelectorAll('.btn').forEach(b=>b.classList.remove('active'));sendHeight();}
+document.getElementById('closeBtn').onclick=closePanel;
+
+// Let people scroll by hand: auto-scroll waits while they touch or wheel
+let holdTimer=null;
+function hold(){userHold=true;clearTimeout(holdTimer);holdTimer=setTimeout(()=>{userHold=false;acc=scroller.scrollTop;},2500);}
+['wheel','touchstart','touchmove','mousedown'].forEach(ev=>scroller.addEventListener(ev,hold,{passive:true}));
+
+let looping=false;
+function tick(){
+  if(panel.classList.contains('open') && Date.now()>startAt && !paused && !userHold && !looping){
+    const max=scroller.scrollHeight-scroller.clientHeight;
+    if(max>0){
+      if(Math.abs(acc-scroller.scrollTop)>3) acc=scroller.scrollTop;
+      acc+=speed*0.5;
+      if(acc>=max){
+        looping=true;
+        setTimeout(()=>{scroller.scrollTo({top:0,behavior:'smooth'});acc=0;setTimeout(()=>looping=false,1500);},3000);
+      }
+      scroller.scrollTop=acc;
+    }
+  }
+  rafId=requestAnimationFrame(tick);
+}
+tick();
+
+// Tell the website page how tall to make the frame
+function sendHeight(){
+  setTimeout(()=>{
+    const h=document.documentElement.scrollHeight;
+    try{parent.postMessage({type:'learnwow-ahead-height',height:h},'*');}catch(e){}
+  },60);
+}
+window.addEventListener('load',sendHeight);
+window.addEventListener('resize',sendHeight);
+</script>
+</body>
+</html>
